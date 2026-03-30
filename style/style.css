@@ -1,0 +1,232 @@
+/**================= RESET ====================*/
+* {
+    box-sizing: border-box;
+}
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+body {
+  /* 4. Increase line-height */
+  line-height: 1.5;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+/*
+  10. Create a root stacking context
+*/
+#root, #__next {
+  isolation: isolate;
+}
+/**================= LAYOUT ====================*/
+body, header, main, footer {
+    padding: 16px;
+    display: flex;
+}
+body {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    
+    flex-flow: column nowrap;
+    justify-content: baseline;
+    align-items: center;
+
+    scroll-behavior: smooth;
+}
+header, footer {
+    width: 80%;
+}
+header {
+    /* background-color: turquoise; */
+    border-bottom: 1px solid var(--secundary);
+    justify-content: center;
+
+    img {
+        height: 64px;
+        margin-left: 16px;
+    }
+
+    h1, p {
+        text-align: center;
+    }
+}
+footer {
+    /* background-color: turquoise; */
+
+    position: absolute;
+    bottom: 0;
+    border-top: 1px solid var(--secundary);
+    ul {
+        display: flex;
+        justify-content: center;
+    }
+}
+main {
+    /* background-color: aquamarine; */
+    min-height: fit-content;
+    max-width: 100%;
+    margin-bottom: 64px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+/**================= articles ====================*/
+main article {
+    border: 0.5px solid var(--secundary);
+    background-color: var(--secundary-semi);
+    padding: 16px;
+    margin: 16px;
+    
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    /* ! */
+    min-height: 300px;
+    min-width: 232px;
+    
+    overflow: scroll;
+    scrollbar-width: thin;
+    /* ! */
+
+    /* p {
+        max-width: 232px;
+    } */
+    h2 {
+        flex: 0 1 auto;
+    }
+    div {
+        margin: 0px;
+        padding: 0px;
+        /* background-color: aquamarine; */
+        flex: 1 1 auto;
+        width: 400px;
+        display: grid;
+
+        form {
+            /* background-color: turquoise; */
+            /* height: 100%; */
+            /* height: 1000px; */
+            display: grid;
+        }
+    }
+
+}
+main article div {
+
+    form {
+        height: 100%;
+        width: 100%;
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: space-between;
+}
+}
+h1, p, article, form, a, li {
+    margin: 4px;
+}
+/**================= THEMES ====================*/
+:root {
+    --primary: #d9c9ba;
+    --secundary: #8C5B3E;
+    --secundary-semi: #8C5B3E15;
+    --light: #E9EDDE;
+    --dark: #26130D;
+    --accent: #0F5475;
+    --accent-semi: #0F547515;
+    /* https://coolors.co/d9c9ba-3d3b30-4d5061-5c80bc-e9edde */
+    /* https://coolors.co/efecca-f25757-571f4e-03b5aa-0f5475 */
+    
+    --typo-title: "Meddon", "Lavishly Yours", cursive;
+    --typo-txt: "Exo 2", sans-serif;
+    
+    --cursor-pen: url("../img/quill.png") 0 32, pointer;
+}
+::selection {
+    color: var(--light);
+    background-color: var(--accent) ;
+}
+body {
+    background-color: var(--light);
+    color: var(--dark);
+
+    user-select: var(--accent);
+}
+h1 {
+    font-family: var(--typo-title);
+    font-size: 3rem;
+    color: var(--accent);
+    /* text-shadow: 2px 2px 10px var(--dark); */
+}
+h2 {
+    font-family: var(--typo-title);
+    font-size: 1rem;
+    text-transform: capitalize;
+}
+p, h3, h4, h5, h6, li, article, form, label, select, option, input, button {
+    font-family: var(--typo-txt);
+    font-size: 1rem;
+    list-style: none;
+    color: var(--dark);
+    background-color: transparent;
+    border: none;
+    
+    & h1, h2 {
+        padding: 8px;
+    }
+}
+option, select, input {
+    border-bottom: 1px solid var(--secundary);
+    cursor: var(--cursor-pen);
+}
+button {
+    border: 1px solid var(--accent);
+    background-color: var(--accent-semi);
+    text-transform: capitalize;
+    border-radius: 4px;
+    &:hover {
+        background-color: var(--accent);
+        color: var(--light);
+    }
+    &:active {
+        background-color: var(--dark);
+        color: var(--light);
+    }
+
+    cursor: var(--cursor-pen);
+}
+main article {
+    cursor: var(--cursor-pen);
+    box-shadow: 1px 1px 10px var(--secundary);
+}

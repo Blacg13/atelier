@@ -185,6 +185,9 @@ main article {
         align-items: center;
         width: 100%;
     }
+    h2 {
+        text-align: center;
+    }
 }
 article .nav-icons {
     display: flex;
@@ -341,7 +344,7 @@ h1, p, article, form, a, li {
     --primary: #d9c9ba;
     --secundary: #8C5B3E;
     --secundary-semi: #8C5B3E15;
-    --light: #EFECCA;
+    --light: #F7F3E8;
     --dark: #26130D;
     --dark-semi: #26130DBF;
     --accent: #0F5475;

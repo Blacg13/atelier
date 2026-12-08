@@ -62,4 +62,4 @@ Les consignes sont chargées avec `fetch`, qui ne fonctionne pas si on ouvre `in
 
 ## Licence
 
-[MIT](LICENSE)
+[GNU GPL v3](LICENSE)

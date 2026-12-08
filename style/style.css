@@ -54,12 +54,10 @@ body, header, main, footer {
     display: flex;
 }
 body {
-    position: relative;
-    min-height: 100vh;
+    min-height: 100dvh;
     width: 100%;
 
     flex-flow: column nowrap;
-    justify-content: baseline;
     align-items: center;
 
     scroll-behavior: smooth;
@@ -70,6 +68,7 @@ header, footer {
 header {
     border-bottom: 1px solid var(--secundary);
     justify-content: center;
+    align-items: center;
 
     img {
         height: 64px;
@@ -81,94 +80,258 @@ header {
     }
 }
 footer {
-    position: absolute;
-    bottom: 0;
+    margin-top: auto;
     border-top: 1px solid var(--secundary);
+    justify-content: center;
     ul {
         display: flex;
+        flex-wrap: wrap;
         justify-content: center;
+        gap: 16px;
+        padding: 0;
     }
 }
 main {
-    min-height: 50dvh;
     width: 100%;
-    margin-bottom: 64px;
-    padding: 64px;
-    display: flex;
+    max-width: 1400px;
+    padding: 32px;
+    gap: 32px;
+    align-items: flex-start;
     justify-content: space-between;
-    }
+}
 #ex-output {
-    min-width: 256px;
-    width: 70%;
-    padding: 16px;
-    margin: 16px;
+    flex: 1 1 60%;
+    min-width: 0;
+    padding: 24px;
     border: solid 1px var(--secundary);
-    /* background-color: var(--secundary-semi); */
-    /* box-shadow: inset 0px 0px 128px var(--secundary); */
-} 
+    position: sticky;
+    top: 16px;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+}
+#ex-input {
+    flex: 0 1 360px;
+    min-width: 0;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 32px;
+}
+#steps {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 32px;
+}
 @media screen and (width < 860px) {
-    header {
-        img {
-            display: none;
-        }
+    header, footer {
+        width: 100%;
+    }
+    header img {
+        display: none;
+    }
+    h1 {
+        font-size: 2.25rem !important;
     }
     main {
         padding: 8px;
+        gap: 24px;
         flex-flow: column-reverse nowrap;
-        align-items: center;
+        align-items: stretch;
     }
-}
-article {
-    position: relative;
-}
-article .nav-icons {
-    width: max-content;
-    display: flex;
-    position: absolute;
-    right: 0;
-    top: -16px;
-    display: none; /*!*/
-
-    img {
-        height: 32px;
-        padding: 4px;
+    #ex-output {
+        position: static;
+        max-height: none;
+        padding: 16px;
+    }
+    #ex-input {
+        flex-basis: auto;
+    }
+    /* sur mobile, le minuteur reste visible en bas de l'écran */
+    #ex-output .timer {
+        position: fixed;
+        z-index: 10;
+        bottom: 12px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: var(--light);
+        box-shadow: 0 2px 12px var(--dark-semi);
     }
 }
 /**================= articles layout ====================*/
 main article {
+    position: relative;
     border: 0.5px solid var(--secundary);
     background-color: var(--secundary-semi);
-    padding: 16px;
-    margin: 16px;
+    padding: 24px 16px 16px;
 
-    min-height: 256px;    /* ! */
-    min-width: 256px;  /*264px ?*/
-    overflow: scroll;
-    scrollbar-width: thin;
-    display: grid;
-    grid-template-rows: min-content;
-    grid-template-columns: 1 auto;
-    place-items: center;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
 
-    div {
-        padding: 16px 4px 32px 4px;
+    > div:not(.nav-icons) {
+        width: 100%;
         max-width: 400px;
-        width:70%;
-        
-        form {
-            height: 100%;
-            display: flex;
-            flex-flow: column nowrap;
-            justify-content: space-between;
-            align-items: center;
-            div {
-                display: flex;
-                flex-flow: column nowrap;
-                min-width: max-content;
-            }
+        padding-top: 8px;
+    }
+    form {
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: center;
+        gap: 12px;
+    }
+    label {
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: center;
+        width: 100%;
+    }
+}
+article .nav-icons {
+    display: flex;
+    position: absolute;
+    right: 4px;
+    top: -18px;
+    background-color: var(--light);
+    border: 0.5px solid var(--secundary);
+    border-radius: 4px;
+
+    button.icon {
+        padding: 2px;
+        background-color: transparent;
+        border: 1px solid transparent;
+        border-radius: 4px;
+        &:hover:not(:disabled) {
+            background-color: var(--accent-semi);
+            border-color: var(--accent);
+        }
+        &:disabled {
+            opacity: 0.3;
+            cursor: not-allowed;
         }
     }
+    img {
+        height: 28px;
+        width: 28px;
+    }
+}
+fieldset {
+    border: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 16px;
+    legend {
+        text-align: center;
+        width: 100%;
+        margin-bottom: 4px;
+    }
+    label {
+        flex-flow: row nowrap !important;
+        width: auto !important;
+        gap: 6px;
+    }
+}
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+/**================= session ====================*/
+.output-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+.timer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 8px;
+    border: 1px solid var(--accent);
+    border-radius: 4px;
+    background-color: var(--accent-semi);
+    &[hidden] {
+        display: none;
+    }
+    #timer-display {
+        font-size: 1.5rem;
+        font-variant-numeric: tabular-nums;
+        color: var(--accent);
+        font-weight: 600;
+    }
+}
+.status {
+    font-style: italic;
+}
+#session-list {
+    padding: 0;
+    margin-top: 16px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 16px;
+}
+.session-item {
+    padding: 16px;
+    border-left: 3px solid var(--secundary);
+    background-color: var(--secundary-semi);
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 8px;
 
+    .session-type {
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--secundary);
+        font-weight: 600;
+    }
+    h3 {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--accent);
+    }
+    .session-empty, .example {
+        font-style: italic;
+    }
+    .example {
+        border-left: 2px solid var(--accent);
+        padding-left: 8px;
+    }
+    .details {
+        padding-left: 4px;
+        li::before {
+            content: "✒ ";
+            color: var(--secundary);
+        }
+    }
+    .words {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 0;
+        li {
+            margin: 0;
+            padding: 2px 10px;
+            border: 1px solid var(--secundary);
+            border-radius: 999px;
+            background-color: var(--light);
+        }
+    }
+    .buttons {
+        justify-content: flex-start;
+    }
+}
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
 }
 h1, p, article, form, a, li {
     margin: 4px;
@@ -198,7 +361,6 @@ h1, p, article, form, a, li {
 body {
     background-color: var(--light);
     color: var(--dark);
-    user-select: var(--accent);
     cursor: var(--cursor-pen);
 }
 label, button, input {
@@ -213,7 +375,9 @@ h1 {
 h2 {
     font-family: var(--typo-title);
     font-size: 1.5rem;
-    text-transform: capitalize;
+    &::first-letter {
+        text-transform: uppercase;
+    }
 }
 p, h3, h4, h5, h6, li, article, form, label, select, option, input, button {
     font-family: var(--typo-txt);
@@ -228,52 +392,67 @@ p, h3, h4, h5, h6, li, article, form, label, select, option, input, button {
     }
 }
 /**================= articles themes ====================*/
-label {
-    width: max-content;
-    input {
-        width: 20%;
-    }
-}
-input::checkmark {
-    color: var(--accent);
-}
 option, select, input {
     border-bottom: 1px solid var(--secundary);
     cursor: var(--cursor-pen);
     background-color: transparent;
-    
-    &:open {
-        background-color: transparent;
-    }
+    padding: 4px;
+}
+select {
+    max-width: 100%;
+}
+input[type=number] {
+    width: 6ch;
+    text-align: center;
+}
+input[type=radio] {
+    accent-color: var(--accent);
 }
 button {
-    /* border: 1px solid var(--accent); */
-    /* background-color: var(--accent-semi); */
-    background-color: var(--dark-semi);
+    background-color: var(--dark);
     color: var(--light);
-    text-transform: capitalize;
+    border: 1px solid var(--dark);
     border-radius: 4px;
-    padding: 8px;
+    padding: 8px 12px;
     width: max-content;
-    &:hover {
-        border: 1px solid var(--accent);
-        background-color: var(--accent-semi);
-        color: var(--dark);
+    max-width: 100%;
+    @media (hover: hover) {
+        &:hover {
+            border: 1px solid var(--accent);
+            background-color: var(--accent-semi);
+            color: var(--dark);
+        }
     }
     &:active {
         background-color: var(--accent);
         color: var(--light);
     }
+    &::first-letter {
+        text-transform: uppercase;
+    }
+    &.secondary {
+        background-color: transparent;
+        color: var(--dark);
+        border-color: var(--secundary);
+    }
+}
+a {
+    color: var(--accent);
+    font-family: var(--typo-txt);
+    text-underline-offset: 3px;
+    &:hover {
+        color: var(--secundary);
+    }
+}
+:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
 }
 main article {
-    cursor: var(--cursor-pen);
     box-shadow: 1px 1px 10px var(--secundary);
 }
-input[type=checkbox], input[type=checkbox]::after {
-    width: 16px;
-    background-color: green;
-    color: crimson;
-}
-input[type=radio]:after {
-    color: crimson;
+@media (prefers-reduced-motion: reduce) {
+    body {
+        scroll-behavior: auto;
+    }
 }

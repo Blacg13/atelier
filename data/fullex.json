@@ -1,7 +1,7 @@
 [
     {
         "id": "1",
-        "name": "trauma character scene",
+        "name": "souvenir marquant",
         "description": "Imaginez une scène qui a impacté durablement votre personnage et écrivez une scène dans laquelle ce personnage la raconte.",
         "label": [
             "character",
@@ -10,7 +10,7 @@
     },
     {
         "id": "2",
-        "name": "intro character scene",
+        "name": "scène d'introduction",
         "description": "Écrivez la scène d'introduction d'un personnage. Imaginez une scène qui montre un de ses traits de personnalité principaux, tout en induisant en erreur sur un autre.",
         "label": [
             "character",
@@ -19,11 +19,173 @@
     },
     {
         "id": "3",
-        "name": "lore description scene",
+        "name": "scène du quotidien",
         "description": "Décrivez une scène quotidienne de la vie d'un endroit de votre univers.",
         "label": [
             "lore",
             "description"
+        ]
+    },
+    {
+        "id": "4",
+        "name": "confrontation",
+        "description": "Deux personnages qui se connaissent bien se disputent à propos d'un objet banal. Sous la dispute, on doit deviner le vrai conflit qui les oppose, sans qu'il soit jamais nommé.",
+        "label": [
+            "character",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "5",
+        "name": "interrogatoire",
+        "description": "Votre personnage est interrogé par quelqu'un qui a du pouvoir sur lui. Il ment sur un point précis. Écrivez l'échange de façon à ce que le lecteur repère le mensonge avant l'interrogateur.",
+        "label": [
+            "character",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "6",
+        "name": "choix impossible",
+        "description": "Placez votre personnage face à un choix où les deux options lui coûtent quelque chose d'important. Écrivez le moment où il agit, sans explication intérieure : ses gestes doivent suffire.",
+        "label": [
+            "character",
+            "action"
+        ]
+    },
+    {
+        "id": "7",
+        "name": "premier échec",
+        "description": "Écrivez la première fois que votre personnage échoue dans ce qu'il fait le mieux. Montrez sa réaction immédiate, dans l'action, en quelques minutes de temps réel.",
+        "label": [
+            "character",
+            "action"
+        ]
+    },
+    {
+        "id": "8",
+        "name": "portrait par les objets",
+        "description": "Décrivez la pièce où vit votre personnage, en son absence. Le lecteur doit comprendre qui il est, ce qu'il craint et ce qu'il espère, uniquement grâce aux objets.",
+        "label": [
+            "character",
+            "description"
+        ]
+    },
+    {
+        "id": "9",
+        "name": "vu par un autre",
+        "description": "Faites décrire votre personnage par quelqu'un qui le déteste, puis par quelqu'un qui l'aime. Les deux portraits doivent parler des mêmes traits physiques.",
+        "label": [
+            "character",
+            "description"
+        ]
+    },
+    {
+        "id": "10",
+        "name": "lettre jamais envoyée",
+        "description": "Votre personnage écrit une lettre à quelqu'un qu'il ne reverra jamais. Alternez le texte de la lettre et ce qu'il fait pendant qu'il l'écrit.",
+        "label": [
+            "character",
+            "mixte"
+        ]
+    },
+    {
+        "id": "11",
+        "name": "dix ans plus tard",
+        "description": "Écrivez une scène où votre personnage retrouve, dix ans plus tard, un lieu ou une personne de son passé. Mêlez description, dialogue et action pour montrer ce qui a changé en lui.",
+        "label": [
+            "character",
+            "mixte"
+        ]
+    },
+    {
+        "id": "12",
+        "name": "carte postale",
+        "description": "Écrivez le texte d'une carte postale envoyée depuis un lieu de votre univers. En quelques lignes, le lecteur doit sentir le climat, les habitudes et un danger local.",
+        "label": [
+            "lore",
+            "description"
+        ]
+    },
+    {
+        "id": "13",
+        "name": "marché",
+        "description": "Décrivez un marché de votre univers en faisant appel aux cinq sens. Glissez au moins trois détails qui révèlent son économie ou ses lois.",
+        "label": [
+            "lore",
+            "description"
+        ]
+    },
+    {
+        "id": "14",
+        "name": "légende racontée",
+        "description": "Un ancien raconte une légende de votre univers à un enfant qui l'interrompt sans cesse. La légende doit révéler une croyance importante de ce monde.",
+        "label": [
+            "lore",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "15",
+        "name": "douane",
+        "description": "Un voyageur passe une frontière de votre univers. Écrivez son échange avec le garde : ce qui est interdit, ce qui est taxé et ce qui fait peur doit apparaître dans le dialogue.",
+        "label": [
+            "lore",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "16",
+        "name": "catastrophe",
+        "description": "Une catastrophe propre à votre univers frappe une ville (magique, technologique, naturelle...). Racontez la première heure du point de vue d'un habitant ordinaire.",
+        "label": [
+            "lore",
+            "action"
+        ]
+    },
+    {
+        "id": "17",
+        "name": "fête",
+        "description": "Racontez une fête traditionnelle de votre univers pendant laquelle un incident se produit. Les rites de la fête doivent influencer la façon dont les gens réagissent.",
+        "label": [
+            "lore",
+            "action"
+        ]
+    },
+    {
+        "id": "18",
+        "name": "page d'encyclopédie",
+        "description": "Écrivez une entrée d'encyclopédie sur un lieu, une créature ou une invention de votre univers, puis un court témoignage de quelqu'un qui contredit cette entrée.",
+        "label": [
+            "lore",
+            "mixte"
+        ]
+    },
+    {
+        "id": "19",
+        "name": "journal de bord",
+        "description": "Écrivez trois entrées du journal d'un explorateur qui découvre une région inconnue de votre univers, en mêlant observations, dialogues rapportés et événements.",
+        "label": [
+            "lore",
+            "mixte"
+        ]
+    },
+    {
+        "id": "20",
+        "name": "non-dits",
+        "description": "Écrivez un dialogue de deux personnages qui ne se disent jamais ce qu'ils pensent. Chaque réplique doit avoir un double sens.",
+        "label": [
+            "character",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "21",
+        "name": "poursuite",
+        "description": "Écrivez une course-poursuite dans un lieu typique de votre univers. Le décor doit gêner ou aider les personnages à chaque étape.",
+        "label": [
+            "lore",
+            "action"
         ]
     }
 ]

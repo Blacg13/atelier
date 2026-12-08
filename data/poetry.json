@@ -1,170 +1,305 @@
 [
     {
-        "nombre de pieds" : [1, 2, 3, 4],
-        "nombre de vers" : [1, 2, 3, 4],
-        "types de rimes paires" : [ "AABB", "ABAB" ],
-        "types de rimes impaires" : ["CDC"],
-        "formes strictes" : ["sonnet"],
-        "contraintes oulipiennes" : [ "poème anatolien", "poème pour bègues", "poème de bistro" ]
+        "nombre de pieds": [
+            4,
+            6,
+            8,
+            10,
+            12
+        ],
+        "nombre de vers": [
+            4,
+            6,
+            8,
+            10,
+            12
+        ],
+        "types de rimes paires": [
+            "AABB",
+            "ABAB",
+            "ABBA"
+        ],
+        "types de rimes impaires": [
+            "AAB",
+            "ABA",
+            "CDC"
+        ],
+        "formes strictes": [
+            "sonnet"
+        ],
+        "contraintes oulipiennes": [
+            "poème anatolien",
+            "poème pour bègue",
+            "monovocalisme",
+            "lipogramme",
+            "boule de neige"
+        ]
     },
     {
-        "name" : "haïku",
-        "forme" : "17 syllabes selon un rythme 5-7-5",
-        "nombre de vers" : [3],
-        "nombre de pieds" : [5, 7, 5],
-        "rimes" : [],
-        "contrainte" : ["ancré dans une saison"]
+        "name": "haïku",
+        "forme": "17 syllabes selon un rythme 5-7-5",
+        "nombre de vers": [
+            3
+        ],
+        "nombre de pieds": [
+            5,
+            7,
+            5
+        ],
+        "rimes": [],
+        "contrainte": [
+            "ancré dans une saison"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "sonnet marotique",
-        "forme" : "14 vers répartis en 2 quatrains et 2 tercets",
-        "nombre de vers" : [4, 4, 3, 3],
-        "nombre de pieds" : [],
-        "rimes" : ["ABBA", "ABBA", "CCD", "EED"],
-        "contrainte" : []
+        "name": "senryū",
+        "forme": "3 vers de 5, 7 et 5 syllabes, comme le haïku",
+        "nombre de vers": [
+            3
+        ],
+        "nombre de pieds": [
+            5,
+            7,
+            5
+        ],
+        "rimes": [],
+        "contrainte": [
+            "parle des travers humains avec humour ou ironie, sans référence à la saison"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "sonnet Peletier",
-        "forme" : "14 vers répartis en 2 quatrains et 2 tercets",
-        "nombre de vers" : [4, 4, 3, 3],
-        "nombre de pieds" : [],
-        "rimes" : ["ABBA", "ABBA", "CCD", "EDE"],
-        "contrainte" : ["alternance entre rimes féminines et masculines"]
+        "name": "sonnet marotique",
+        "forme": "14 vers répartis en 2 quatrains et 2 tercets",
+        "nombre de vers": [
+            4,
+            4,
+            3,
+            3
+        ],
+        "nombre de pieds": [
+            12
+        ],
+        "rimes": [
+            "ABBA",
+            "ABBA",
+            "CCD",
+            "EED"
+        ],
+        "contrainte": [],
+        "genre": "m"
     },
     {
-        "name" : "sonnet élisabethain",
-        "forme" : "14 vers répartis en 3 quatrains à rimes croisées et 1 distique final à rimes redoublées",
-        "nombre de vers" : [4, 4, 3, 3],
-        "nombre de pieds" : [],
-        "rimes" : ["ABAB", "CDCD", "EFEF", "GG"],
-        "contrainte" : []
+        "name": "sonnet Peletier",
+        "forme": "14 vers répartis en 2 quatrains et 2 tercets",
+        "nombre de vers": [
+            4,
+            4,
+            3,
+            3
+        ],
+        "nombre de pieds": [
+            12
+        ],
+        "rimes": [
+            "ABBA",
+            "ABBA",
+            "CCD",
+            "EDE"
+        ],
+        "contrainte": [
+            "alternance entre rimes féminines et masculines"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "sonnet shakespearien",
-        "forme" : "14 vers répartis en 3 quatrain et 1 distique final à rimes redoublées",
-        "nombre de vers" : [4, 4, 3, 3],
-        "nombre de pieds" : [],
-        "rimes" : ["ABBA", "CDDC", "EFFE", "GG"],
-        "contrainte" : []
+        "name": "sonnet élisabéthain (ou shakespearien)",
+        "forme": "14 vers répartis en 3 quatrains à rimes croisées et 1 distique final à rimes plates",
+        "nombre de vers": [
+            4,
+            4,
+            4,
+            2
+        ],
+        "nombre de pieds": [
+            10
+        ],
+        "rimes": [
+            "ABAB",
+            "CDCD",
+            "EFEF",
+            "GG"
+        ],
+        "contrainte": [
+            "le distique final apporte une chute ou une morale"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "sonnet irrégulier",
-        "forme" : "14 vers répartis en 2 quatrains et 2 tercets répartis librement",
-        "nombre de vers" : [4, 3, 4, 3],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "sonnet irrégulier",
+        "forme": "14 vers répartis en 2 quatrains et 2 tercets, placés librement",
+        "nombre de vers": [
+            4,
+            3,
+            4,
+            3
+        ],
+        "nombre de pieds": [],
+        "rimes": [],
+        "contrainte": [
+            "les rimes et l'ordre des strophes sont libres"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "sonnet reflété",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "acrostiche",
+        "forme": "les premières lettres des vers, lues de haut en bas, forment un mot ou un nom",
+        "nombre de vers": [],
+        "nombre de pieds": [],
+        "rimes": [],
+        "contrainte": [
+            "autant de vers que de lettres dans le mot choisi"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "acrostiche",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "ballade",
+        "forme": "3 huitains suivis d'un envoi de 4 vers, tous terminés par le même refrain",
+        "nombre de vers": [
+            8,
+            8,
+            8,
+            4
+        ],
+        "nombre de pieds": [
+            8
+        ],
+        "rimes": [
+            "ABABBCBC",
+            "ABABBCBC",
+            "ABABBCBC",
+            "BCBC"
+        ],
+        "contrainte": [
+            "l'envoi s'adresse à quelqu'un (« Prince », « Ami »...)"
+        ],
+        "genre": "f"
     },
     {
-        "name" : "ballade",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "poème de Fibonacci",
+        "forme": "6 vers dont le nombre de syllabes suit la suite de Fibonacci",
+        "nombre de vers": [
+            6
+        ],
+        "nombre de pieds": [
+            1,
+            1,
+            2,
+            3,
+            5,
+            8
+        ],
+        "rimes": [],
+        "contrainte": [],
+        "genre": "m"
     },
     {
-        "name" : "poème de Fibonacci",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "fu",
+        "forme": "forme chinoise qui mêle prose rythmée et vers rimés",
+        "nombre de vers": [],
+        "nombre de pieds": [],
+        "rimes": [],
+        "contrainte": [
+            "décrire longuement et en détail un lieu, un objet ou un événement"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "Fu",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "limerick",
+        "forme": "5 vers humoristiques, les vers 3 et 4 étant plus courts",
+        "nombre de vers": [
+            5
+        ],
+        "nombre de pieds": [
+            8,
+            8,
+            5,
+            5,
+            8
+        ],
+        "rimes": [
+            "AABBA"
+        ],
+        "contrainte": [
+            "le premier vers présente souvent un personnage et son lieu d'origine"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "Limerick",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "pantoum",
+        "forme": "quatrains à rimes croisées où les vers 2 et 4 de chaque strophe deviennent les vers 1 et 3 de la suivante",
+        "nombre de vers": [
+            4,
+            4,
+            4,
+            4
+        ],
+        "nombre de pieds": [],
+        "rimes": [
+            "ABAB",
+            "BCBC",
+            "CDCD",
+            "DADA"
+        ],
+        "contrainte": [
+            "le dernier vers du poème reprend le premier"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "Pantoum",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "rondeau",
+        "forme": "15 vers sur deux rimes, en 3 strophes de 5, 4 et 6 vers",
+        "nombre de vers": [
+            5,
+            4,
+            6
+        ],
+        "nombre de pieds": [
+            8
+        ],
+        "rimes": [
+            "AABBA",
+            "AABR",
+            "AABBAR"
+        ],
+        "contrainte": [
+            "le refrain (R) reprend les premiers mots du poème à la fin des strophes 2 et 3"
+        ],
+        "genre": "m"
     },
     {
-        "name" : "Senryuu",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "chanson de geste",
+        "forme": "récit épique en laisses (strophes de longueur variable) sur une même assonance",
+        "nombre de vers": [],
+        "nombre de pieds": [
+            10
+        ],
+        "rimes": [],
+        "contrainte": [
+            "raconter un exploit héroïque, avec des formules qui reviennent"
+        ],
+        "genre": "f"
     },
     {
-        "name" : "rondeau",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
-    },
-    {
-        "name" : "ballade",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
-    },
-    {
-        "name" : "chanson de geste",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
-    },
-    {
-        "name" : "ode",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
-    },
-    {
-        "name" : "acrostiche",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
-    },
-    {
-        "name" : "",
-        "forme" : "",
-        "nombre de vers" : [],
-        "nombre de pieds" : [],
-        "rimes" : [],
-        "contrainte" : []
+        "name": "ode",
+        "forme": "poème lyrique en strophes égales",
+        "nombre de vers": [],
+        "nombre de pieds": [],
+        "rimes": [],
+        "contrainte": [
+            "célébrer une personne, un objet ou un événement"
+        ],
+        "genre": "f"
     }
 ]

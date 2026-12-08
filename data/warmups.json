@@ -1,0 +1,50 @@
+[
+    {
+        "name": "écriture automatique",
+        "description": "Écrivez sans vous arrêter pendant toute la durée de l'exercice. Si vous bloquez, recopiez le dernier mot jusqu'à ce qu'une idée revienne."
+    },
+    {
+        "name": "je me souviens",
+        "description": "Écrivez une série de phrases qui commencent toutes par « Je me souviens », à la manière de Georges Perec. Des souvenirs petits, précis et partagés."
+    },
+    {
+        "name": "portrait chinois",
+        "description": "Faites le portrait d'une personne (ou de vous-même) avec des « Si c'était... » : un animal, une couleur, un plat, un lieu, une heure de la journée."
+    },
+    {
+        "name": "inventaire de poche",
+        "description": "Listez tout ce qu'il y a dans une poche, un sac ou un tiroir imaginaire. Chaque objet doit raconter un petit bout de l'histoire de son propriétaire."
+    },
+    {
+        "name": "lettre à un objet",
+        "description": "Écrivez une lettre d'amour, de reproche ou d'adieu à un objet du quotidien."
+    },
+    {
+        "name": "première phrase",
+        "description": "Écrivez dix premières phrases de romans qui n'existent pas. Chacune doit donner envie de lire la suite."
+    },
+    {
+        "name": "cadavre exquis solo",
+        "description": "Écrivez une phrase, cachez-la, puis écrivez la suivante en ne connaissant que son dernier mot. Recommencez cinq fois et lisez le tout."
+    },
+    {
+        "name": "changement de point de vue",
+        "description": "Racontez la même scène très courte (une tasse qui tombe) trois fois : du point de vue d'une personne, d'un animal, puis de la tasse."
+    },
+    {
+        "name": "sens interdits",
+        "description": "Décrivez un lieu familier sans utiliser la vue : seulement les sons, les odeurs, les textures et les goûts."
+    },
+    {
+        "name": "liste des choses",
+        "description": "Écrivez une liste de « choses qui font battre le cœur » ou de « choses qui agacent », à la manière de Sei Shōnagon."
+    },
+    {
+        "name": "dialogue sans verbe de parole",
+        "description": "Écrivez un court dialogue sans aucun « dit-il » ni « répondit-elle ». Le lecteur doit toujours savoir qui parle."
+    },
+    {
+        "name": "titre au hasard",
+        "description": "Inventez un titre de livre avec deux mots tirés de la carte « inspiration », puis écrivez la quatrième de couverture."
+    }
+]

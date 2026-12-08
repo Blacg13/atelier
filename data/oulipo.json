@@ -1,0 +1,257 @@
+[
+  {
+    "name": "S+7 (ou N+7)",
+    "description": "Remplacer chaque nom (substantif) d'un texte existant par le septième nom trouvé après lui dans un dictionnaire donné.",
+    "exemple": "La 'cigale' ayant chanté tout l'été devient la 'clémentine' ayant chanté tout l'été (selon le dictionnaire utilisé)."
+  },
+  {
+    "name": "lipogramme",
+    "description": "Produire un texte dans lequel une ou plusieurs lettres de l'alphabet sont délibérément exclues.",
+    "exemple": "'La Disparition' de Georges Perec est un roman entier écrit sans la lettre 'e'."
+  },
+  {
+    "name": "palindrome",
+    "description": "Texte qui peut se lire de gauche à droite ou de droite à gauche tout en conservant le même sens (ou un sens cohérent).",
+    "exemple": "Esope reste ici et se repose."
+  },
+  {
+    "name": "ladrerie",
+    "description": "Poème ou phrase où l'on économise les lettres, souvent en utilisant des mots qui se prononcent de la même manière mais s'écrivent différemment.",
+    "exemple": "Gall, amant de la Reine, alla, tour magnanime, / Galamment de l'Arène à la Tour Magne, à Nîmes."
+  },
+  {
+    "name": "beau présent",
+    "description": "Écrire un texte en n'utilisant que les lettres contenues dans le nom et le prénom du destinataire.",
+    "exemple": "Pour 'Albert', on ne peut utiliser que les lettres A, L, B, E, R, T (ex: Ta table rase)."
+  },
+  {
+    "name": "abécédaire",
+    "description": "Écrivez un texte dont les initiales de chaque mots se suivent dans l'ordre alphabétique.",
+    "exemple": "à brader, cinq danseuses en froufrou grassouillettes, huit ingénues joueueses kleptomanes le matin, neuf (onze peut-être) qadragéniares rabougries, six travailleuses, une valeureuse walkyrie, x yuppies zélées."
+  },
+  {
+    "name": "acronyme",
+    "description": "Listez les différentes possibilités dans un acronyme que vous avez choisi, si possible dans différents champs sémantiques.",
+    "exemple": "HLM : Habitation à Loyer Modéré, Horriblement Long Mois, Habituel Logorrhée Matinale..."
+  },
+  {
+    "name": "acrostiche universel",
+    "description": "Choisissez un mot ou un nom. Écrivez un poème qui compte autant de vers que ce mot compte de lettres : le premier vers commence par la première lettre, le deuxième par la deuxième, et ainsi de suite.",
+    "exemple": "Avec « MER » : Matin d'écume, / Embruns sur la digue, / Rêves de large."
+  },
+  {
+    "name": "alexandrin greffé",
+    "description": "Ce vers a été obtenu en greffant un hémistiche emprunté à un alexandrin de Mallarmé sur un hémistiche emprunté à un alexandrin de Musset, d’où le nom de Mallurset, affecté à son auteur supposé. Le procédé de la greffe permet de composer à foison des alexandrins parfaitement originaux et parfaitement classiques.",
+    "exemple": "\"Sur le vide papier sont les chants les plus beaux\" Mallurset"
+  },
+  {
+    "name": "algorithme de Mathews",
+    "description": "Choisir un mot, en changer une lettre pour avoir un autre mot, et ainsi de suite.",
+    "exemple": "cire, mire, mare, mari, pari, pali, poli"
+  },
+  {
+    "name": "alva (alexandrin de longueur variable)",
+    "description": "Si, dans un alexandrin classique, on choisit de ne pas compter des ‘e muets’ non élidés, le vers raccourcit. Si on a recours a des élisions plus brutales, il raccourcit encore.",
+    "exemple": "Soit le vers de Racine (Phèdre) : Oui, prince, je languis, je brûle pour Thésée. Par élisions successives on peut lui donner la longueur 11 : Oui, prince, je languis, je brûl’ pour Thésée ; puis la longueur 10 : Oui, princ’, je languis, je brûl’ pour Thésée ; puis 9 : : Oui, princ’, j’ languis, je brûl’ pour Thésée ; et enfin 8 : : Oui, princ’, j’ languis, je brûl’ pour Thésée."
+  },
+  {
+    "name": "anaérobie",
+    "description": "En asphyxiant un texte, c’est à dire en  le privant d’r, on obtient un autre texte qui est dit anaérobie du premier. L’asphyxie est phonétique et non graphique.",
+    "exemple": "cette rosse amorale a fait crouler le parterre : cet os à moelle a fait couler le pâté"
+  },
+  {
+    "name": "poème anagrammatique",
+    "description": "Écrivez un poème dont tous les vers sont composés avec exactement les mêmes lettres, placées chaque fois dans un ordre différent.",
+    "exemple": "« Marie » / « aimer » / « ramie »."
+  },
+  {
+    "name": "poème antérime",
+    "description": "Poème dont la rime est en début de vers.",
+    "exemple": "Tandis qu’issu du monstre un parfum d’océan / Tend, discret, à masquer leur fumet malséant"
+  },
+  {
+    "name": "antirime",
+    "description": "Écrivez deux vers : le second doit se terminer par les sons « opposés » (antiphonèmes) de ceux qui terminent le premier. Une rime à l'envers, en somme.",
+    "exemple": ""
+  },
+  {
+    "name": "aphorisme",
+    "description": "On conserve le moule (la structure syntaxique) d’un aphorisme de départ, mais certains éléments (substantifs, verbes, adjectifs, adverbes) sont remplacés par d’autres de même nature",
+    "exemple": "\"Un peu d’internationalisme éloigne de la patrie, beaucoup en rapproche\", \"Un peu de haine éloigne de l’amour, beaucoup en rapproche\", \"Un peu d’érotisme éloigne de l’héroïsme, beaucoup en rapproche.\" "
+  },
+  {
+    "name": "avion",
+    "description": "Supprimer des lettres d'un mot pour en créer un autre",
+    "exemple": "abréviation : avion"
+  },
+  {
+    "name": "baobab ordinaire",
+    "description": "Texte saturé de syllabes renvoyant à deux mots d'un même champ sémantique (haut et bas, pou et tique...)",
+    "exemple": "pou et tique : / Je voudrais partir. / Quitter / la poussière des villes frénétiques, / l’odeur épouvantables des poubelles aromatiques, / les poulaillers pathétiques / les poudding au goût de plastiques […]"
+  },
+  {
+    "name": "baobab strict",
+    "description": "Texte dans lequel deux syllabes renvoyant à deux mots d'un même champ sémantique (haut et bas, pou et tique...) sont systématiquement utilisés sur la même ligne, soit l'un à côté de l'autre, soit de part et d'autre",
+    "exemple": "bas et haut : / Il y a Othon avec son bâton. Il y a Otto avec son bateau. / Ah quel chaos dans le cabas. / Ces barriques sont théoriques / Vas-donc, bâtard du tarot !"
+  },
+  {
+    "name": "beau présent, belle présente",
+    "description": "Écrivez un poème en l'honneur d'une personne, aimée ou détestée, en n'utilisant que les lettres de son prénom et de son nom.",
+    "exemple": ""
+  },
+  {
+    "name": "epithalame oulipien",
+    "description": "Écrivez un poème pour un couple : la première partie n'utilise que les lettres du nom de l'un, la deuxième celles du nom de l'autre, et la dernière mêle les lettres des deux.",
+    "exemple": ""
+  },
+  {
+    "name": "boule de neige",
+    "description": "Écrivez un poème dont le premier vers a une lettre (ou un mot), le deuxième deux, le troisième trois, et ainsi de suite. Vous pouvez aussi faire fondre la boule en redescendant.",
+    "exemple": "O / tu / ris / sous / l'averse"
+  },
+  {
+    "name": "cornichon",
+    "description": "Choisissez un mot dont les deux moitiés présentent un même rapport sémantique (par exemple le tout et la partie) et composez un texte à partir de ces mots.",
+    "exemple": "corps et nichon : cornichon"
+  },
+  {
+    "name": "exercice de style",
+    "description": "Racontez une petite histoire sans importance (un incident dans un bus, par exemple), puis réécrivez-la de plusieurs façons : en alexandrins, en langage soutenu, sous forme de lettre officielle, en onomatopées...",
+    "exemple": "Les « Exercices de style » de Raymond Queneau racontent 99 fois la même scène."
+  },
+  {
+    "name": "filigrane",
+    "description": "Choisissez un mot, cherchez dans le dictionnaire les locutions qui le contiennent, puis écrivez un texte qui les enchaîne toutes sans jamais citer ce mot.",
+    "exemple": ""
+  },
+  {
+    "name": "haï-kaïsation",
+    "description": "Prenez un poème connu et ne gardez que la fin de chaque vers. Vous obtenez un poème très bref, proche du haïku.",
+    "exemple": "« Le Corbeau et le Renard » devient : perché / un fromage / alléché / ce langage."
+  },
+  {
+    "name": "Homomorphisme",
+    "description": "Choisissez un texte court (une phrase, une fable, un proverbe) et écrivez un nouveau texte qui garde exactement la même structure : même nombre de mots, même grammaire, mêmes voyelles...",
+    "exemple": "« Le chat dort sur le canapé » devient « Le roi pleure sous le parapluie »."
+  },
+  {
+    "name": "Homophonies",
+    "description": "Écrivez un texte qui joue sur des mots ou des phrases qui se prononcent de la même façon mais ne veulent pas dire la même chose : calembours, à-peu-près, vers holorimes.",
+    "exemple": "« Gall, amant de la Reine... » / « Galamment de l'Arène... »"
+  },
+  {
+    "name": "Hypertropes",
+    "description": "Écrivez une suite de poèmes très courts où chaque poème reprend des vers des poèmes précédents, en suivant la suite de Fibonacci (1, 1, 2, 3, 5, 8 vers...).",
+    "exemple": ""
+  },
+  {
+    "name": "Intérieur de poème",
+    "description": "Prenez un poème et retirez le premier et le dernier mot de chaque vers. Lisez ce qui reste et retravaillez-le pour en faire un poème neuf.",
+    "exemple": ""
+  },
+  {
+    "name": "inventaire",
+    "description": "Choisissez un poème connu et relevez tous ses noms (ou tous ses verbes, ou tous ses adjectifs) dans l'ordre. Présentez cette liste comme un nouveau poème.",
+    "exemple": ""
+  },
+  {
+    "name": "langage cuit",
+    "description": "Écrivez un texte à partir d'expressions toutes faites dont vous remplacez un mot (souvent l'adjectif) par son contraire.",
+    "exemple": "« Une nuit blanche » devient « une nuit noire », « un froid de canard » devient « un chaud de canard »."
+  },
+  {
+    "name": "égal franglais",
+    "description": "Écrivez une phrase ou un court texte qui peut se lire à la fois en français et en anglais, avec un sens différent dans chaque langue.",
+    "exemple": "« Pas de lieu Rhône que nous » se prononce comme « Paddle your own canoe »."
+  },
+  {
+    "name": "leiris",
+    "description": "Définissez des mots en vous laissant guider par les lettres et les sons qui les composent, plutôt que par leur vrai sens.",
+    "exemple": "« Abricot : un bric-à-brac de petits ronds » (dans l'esprit du « Glossaire » de Michel Leiris)."
+  },
+  {
+    "name": "lipossible",
+    "description": "Prenez un mot et retirez-lui un type de lettres (toutes les voyelles, toutes les consonnes, une lettre précise) pour en former un autre. Écrivez un texte qui relie les deux mots.",
+    "exemple": "« Orange » privé de son « o » devient « range »."
+  },
+  {
+    "name": "Liponymie",
+    "description": "Écrivez un texte sans utiliser une catégorie de mots : aucun adjectif, ou aucun verbe conjugué, ou aucun nom.",
+    "exemple": ""
+  },
+  {
+    "name": "Littérature définitionnelle",
+    "description": "Prenez une phrase courte et remplacez chaque mot important par sa définition du dictionnaire. Recommencez sur le résultat pour voir la phrase enfler.",
+    "exemple": "« Le chat dort » devient « Le petit mammifère domestique à poils doux est dans le sommeil »."
+  },
+  {
+    "name": "Littérature en graphe",
+    "description": "Écrivez une histoire à embranchements : à certains moments, le lecteur choisit entre deux suites, comme dans un livre dont vous êtes le héros.",
+    "exemple": ""
+  },
+  {
+    "name": "locurime et aphorime",
+    "description": "Prenez une locution ou un proverbe et remplacez un mot par un autre qui rime avec lui, puis écrivez quelques lignes qui donnent un sens à la nouvelle expression.",
+    "exemple": "« Qui vole un œuf vole un bœuf » devient « Qui vole un œuf vole un neuf »."
+  },
+  {
+    "name": "locutions introuvables",
+    "description": "Inventez de nouvelles expressions en croisant deux locutions connues, puis écrivez une scène où un personnage les emploie le plus naturellement du monde.",
+    "exemple": "« Tomber dans les pommes » + « Avoir la pêche » donne « tomber dans la pêche »."
+  },
+  {
+    "name": "LSD (littérature sémo-définitionnelle)",
+    "description": "Comme la littérature définitionnelle, remplacez chaque mot d'une phrase par une définition, mais choisissez des définitions inattendues, poétiques ou détournées.",
+    "exemple": ""
+  },
+  {
+    "name": "monkine",
+    "description": "Écrivez un poème à mots-rimes : choisissez quelques mots, terminez chaque vers de la première strophe par ces mots, puis reprenez-les dans un ordre qui tourne à chaque strophe.",
+    "exemple": ""
+  },
+  {
+    "name": "monovocalisme",
+    "description": "Écrivez un texte qui n'utilise qu'une seule voyelle (par exemple, uniquement le « e »).",
+    "exemple": "« Les Revenentes » de Georges Perec n'utilise que la voyelle « e »."
+  },
+  {
+    "name": "morale élémentaire",
+    "description": "Forme inventée par Queneau : écrivez trois parties faites de groupes « nom + adjectif » (par exemple quatre lignes de trois groupes), séparées par de courts interludes de quelques mots.",
+    "exemple": ""
+  },
+  {
+    "name": "N-ine",
+    "description": "Choisissez un nombre n et n mots. Écrivez n strophes de n vers, chaque vers finissant par l'un de ces mots, dans un ordre qui change à chaque strophe selon une spirale. La sextine en est la version à 6.",
+    "exemple": ""
+  },
+  {
+    "name": "oblique",
+    "description": "Définissez un mot uniquement en le reliant à d'autres mots avec lesquels il a des lettres ou des sons en commun.",
+    "exemple": ""
+  },
+  {
+    "name": "ouliporime",
+    "description": "Choisissez un mot de trois syllabes. Écrivez un poème de trois vers courts : chaque vers se termine par une syllabe de ce mot, dans l'ordre.",
+    "exemple": ""
+  },
+  {
+    "name": "parcours obligé / logo-rallye",
+    "description": "Tirez une liste de mots au hasard (avec la carte « inspiration », par exemple) et écrivez un texte qui les utilise tous, dans l'ordre.",
+    "exemple": ""
+  },
+  {
+    "name": "perverbe",
+    "description": "Coupez deux proverbes en deux et recollez le début de l'un avec la fin de l'autre. Écrivez une petite histoire qui illustre ce nouveau proverbe.",
+    "exemple": "« Pierre qui roule... ne fait pas le printemps »."
+  },
+  {
+    "name": "poème anatolien",
+    "description": "Écrivez un poème qui peut se dire sans que les lèvres se touchent : aucun b, p ni m.",
+    "exemple": ""
+  },
+  {
+    "name": "poème pour bègue",
+    "description": "Écrivez un poème où, dans chaque vers, chaque syllabe est aussitôt répétée (« ma-ma », « ri-ri »), comme si un bègue le récitait, tout en gardant un sens.",
+    "exemple": ""
+  }
+]

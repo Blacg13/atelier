@@ -1,0 +1,262 @@
+[
+    {
+    "name": "S+7 (ou N+7)",
+    "description": "Remplacer chaque nom (substantif) d'un texte existant par le septième nom trouvé après lui dans un dictionnaire donné.",
+    "exemple": "La 'cigale' ayant chanté tout l'été devient la 'clémentine' ayant chanté tout l'été (selon le dictionnaire utilisé)."
+  },
+  {
+    "name": "lipogramme",
+    "description": "Produire un texte dans lequel une ou plusieurs lettres de l'alphabet sont délibérément exclues.",
+    "exemple": "'La Disparition' de Georges Perec est un roman entier écrit sans la lettre 'e'."
+  },
+  {
+    "name": "palindrome",
+    "description": "Texte qui peut se lire de gauche à droite ou de droite à gauche tout en conservant le même sens (ou un sens cohérent).",
+    "exemple": "Esope reste ici et se repose."
+  },
+  {
+    "name": "ladrerie",
+    "description": "Poème ou phrase où l'on économise les lettres, souvent en utilisant des mots qui se prononcent de la même manière mais s'écrivent différemment.",
+    "exemple": "Gall, amant de la Reine, alla, tour magnanime, / Galamment de l'Arène à la Tour Magne, à Nîmes."
+  },
+  {
+    "name": "beau présent",
+    "description": "Écrire un texte en n'utilisant que les lettres contenues dans le nom et le prénom du destinataire.",
+    "exemple": "Pour 'Albert', on ne peut utiliser que les lettres A, L, B, E, R, T (ex: Ta table rase)."
+  },
+  {
+        "name" : "abécédaire",
+        "description" : "écrivez un texte dont les initiales de chaque mots se suivent dans l'ordre alphabétique.",
+        "exemple" : "à brader, cinq danseuses en froufrou grassouillettes, huit ingénues joueueses kleptomanes le matin, neuf (onze peut-être) qadragéniares rabougries, six travailleuses, une valeureuse walkyrie, x yuppies zélées."
+    },
+    {
+        "name" : "acronyme",
+        "description" : "listez les différentes possibilités dans un acronyme que vous avez choisi, si possible dans différents champs sémantiques.",
+        "exemple" : "HLM : Habitation à Loyer Modéré, Horriblement Long Mois, Habituel Logorrhée Matinale..."
+    },
+    {
+        "name" : "acrostiche universel",
+        "description" : "à partir d’un nom ou d’un mot donné, l’acrostiche est un poème qui compte autant de vers que ce mot compte de lettres, et dont le premier vers commence par la première lettre du mot, le deuxième par la deuxième, et ainsi de suite.",
+        "exemple" : ""
+    },
+        {
+        "name" : "alexandrin greffé",
+        "description" : "Ce vers a été obtenu en greffant un hémistiche emprunté à un alexandrin de Mallarmé sur un hémistiche emprunté à un alexandrin de Musset, d’où le nom de Mallurset, affecté à son auteur supposé. Le procédé de la greffe permet de composer à foison des alexandrins parfaitement originaux et parfaitement classiques.",
+        "exemple" : "\"Sur le vide papier sont les chants les plus beaux\" Mallurset"
+    },
+        {
+        "name" : "algorithme de Mathews",
+        "description" : "Choisir un mot, en changer une lettre pour avoir un autre mot, et ainsi de suite.",
+        "exemple" : "cire, mire, mare, mari, pari, pali, poli"
+    },
+        {
+        "name" : "alva (alexandrin de longueur variable)",
+        "description" : "Si, dans un alexandrin classique, on choisit de ne pas compter des ‘e muets’ non élidés, le vers raccourcit. Si on a recours a des élisions plus brutales, il raccourcit encore.",
+        "exemple" : "Soit le vers de Racine (Phèdre) : Oui, prince, je languis, je brûle pour Thésée. Par élisions successives on peut lui donner la longueur 11 : Oui, prince, je languis, je brûl’ pour Thésée ; puis la longueur 10 : Oui, princ’, je languis, je brûl’ pour Thésée ; puis 9 : : Oui, princ’, j’ languis, je brûl’ pour Thésée ; et enfin 8 : : Oui, princ’, j’ languis, je brûl’ pour Thésée."
+        },
+        {
+        "name" : "anaérobie",
+        "description" : " En asphyxiant un texte, c’est à dire en  le privant d’r, on obtient un autre texte qui est dit anaérobie du premier. L’asphyxie est phonétique et non graphique.",
+        "exemple" : "cette rosse amorale a fait crouler le parterre : cet os à moelle a fait couler le pâté"
+    },
+        {
+        "name" : "poème anagrammatique",
+        "description" : "Un poème anagrammatique est un poème dont tous les vers successifs sont composés avec  les mêmes lettres, mises chaque fois dans un ordre différent.",
+        "exemple" : ""
+    },
+        {
+        "name" : "poème antérime",
+        "description" : "poème dont la rime est en début de vers.",
+        "exemple" : "Tandis qu’issu du monstre un parfum d’océan / Tend, discret, à masquer leur fumet malséant"
+    },
+        {
+        "name" : "antirime",
+        "description" : "cette contrainte découle naturellement de la définition de l’antiphonème dont les traits distinctifs sont des complémentaires de ceux du phonème. L’antirime associe deux vers dont le second se termine par un ou des antiphonèmes des phonèmes qui achèvent le premier.",
+        "exemple" : ""
+    },
+    {
+        "name" : "aphorisme",
+        "description" : "on conserve le moule (la structure syntaxique) d’un aphorisme de départ, mais certains éléments (substantifs, verbes, adjectifs, adverbes) sont remplacés par d’autres de même nature",
+        "exemple" : "\"Un peu d’internationalisme éloigne de la patrie, beaucoup en rapproche\", \"Un peu de haine éloigne de l’amour, beaucoup en rapproche\", \"Un peu d’érotisme éloigne de l’héroïsme, beaucoup en rapproche.\" "
+    },
+        {
+        "name" : "avion",
+        "description" : "supprimer des lettres d'un mot pour en créer un autre",
+        "exemple" : "abréviation : avion"
+    },
+        {
+        "name" : "baobab ordinaire",
+        "description" : "texte saturé de syllabes renvoyant à deux mots d'un même champ sémantique (haut et bas, pou et tique...)",
+        "exemple" : "pou et tique : / Je voudrais partir. / Quitter / la poussière des villes frénétiques, / l’odeur épouvantables des poubelles aromatiques, / les poulaillers pathétiques / les poudding au goût de plastiques […]"
+    },
+        {
+        "name" : "baobab strict",
+        "description" : "texte dans lequel deux syllabes renvoyant à deux mots d'un même champ sémantique (haut et bas, pou et tique...) sont systématiquement utilisés sur la même ligne, soit l'un à côté de l'autre, soit de part et d'autre",
+        "exemple" : "bas et haut : / Il y a Othon avec son bâton. Il y a Otto avec son bateau. / Ah quel chaos dans le cabas. / Ces barriques sont théoriques / Vas-donc, bâtard du tarot !"
+    },
+        {
+        "name" : "beau présent, belle présente",
+        "description" : "poème composé en l’honneur d’une personne d’un sexe ou un autre, chérie ou détestée. Chaque vers est écrit en n’utilisant que les lettres du nom du ou de la destinataire.",
+        "exemple" : ""
+    },
+        {
+        "name" : "epithalame oulipien",
+        "description" : "poème composé en l'honneur de deux personnes, généralement un couple, dans lequel seront utilisés exclusivement les lettres de leurs deux prénoms réunis, soit dans le poème en entier, soit dans une troisième strophe dont chacune des strophes précédentes utilisera seulement un prénom",
+        "exemple" : ""
+    },
+        {
+        "name" : "boule de neige",
+        "description" : "poème dont le nombre de pieds par vers s'incrémente ou se décrémente de un",
+        "exemple" : ""
+    },
+        {
+        "name" : "cornichon",
+        "description" : "choisissez un mot dont les deux moitiés présentent un même rapport sémantique (par exemple le tout et la partie) et composez un texte à partir de ces mots.",
+        "exemple" : "corps et nichon : cornichon"
+    },
+        {
+        "name" : "exercice de style",
+        "description" : "à partir d'une histoire aux péripéties insignifiantes, écrives 99 récits différents par leur style ou un seul en vous inspirant d'un mot au hasard",
+        "exemple" : ""
+    },
+        {
+        "name" : "filigrane",
+        "description" : "Dans un dictionnaire de référence, sélectionner un certain nombre de locutions contenant un mot donné. Effacer le mot dans chaque locution. Construire un court poème avec ce qui reste.",
+        "exemple" : ""
+    },
+        {
+        "name" : "haï-kaïsation",
+        "description" : " on ne garde d’un poème que des fins de vers, créant ainsi des poèmes très brefs, proches du haïku.",
+        "exemple" : ""
+    },
+        {
+        "name" : "Homomorphisme",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "Homophonies",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "Hypertropes",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "Intérieur de poème",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "inventaire",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "langage cuit",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "égal franglais",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "leiris",
+        "description" : "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nemo a obcaecati maiores consequatur quo delectus perferendis eius natus quibusdam fuga tenetur iusto magni error pariatur similique voluptates unde, voluptas voluptatem iste exercitationem eum? Tempore, ipsum ex nisi aperiam nihil repudiandae mollitia maxime aliquid expedita? Magni ea optio voluptatem id recusandae?",
+        "exemple" : ""
+    },
+        {
+        "name" : "lipossible",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "Liponymie",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "Littérature définitionnelle",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "Littérature en graphe",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "locurime et aphorime",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "locutions introuvables",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "LSD (littérature sémo-définitionnelle",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "monkine",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "monovocalisme",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "morale élémentaire",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "N-ine",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "oblique",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "ouliporime",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "palindrome",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "parcours obligé / logo-rallye",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "perverbe",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "poème anatolien",
+        "description" : "",
+        "exemple" : ""
+    },
+        {
+        "name" : "poème pour bègue",
+        "description" : "",
+        "exemple" : ""
+    }
+]

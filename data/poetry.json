@@ -1,0 +1,170 @@
+[
+    {
+        "nombre de pieds" : [1, 2, 3, 4],
+        "nombre de vers" : [1, 2, 3, 4],
+        "types de rimes paires" : [ "AABB", "ABAB" ],
+        "types de rimes impaires" : ["CDC"],
+        "formes strictes" : ["sonnet"],
+        "contraintes oulipiennes" : [ "poème anatolien", "poème pour bègues", "poème de bistro" ]
+    },
+    {
+        "name" : "haïku",
+        "forme" : "17 syllabes selon un rythme 5-7-5",
+        "nombre de vers" : [3],
+        "nombre de pieds" : [5, 7, 5],
+        "rimes" : [],
+        "contrainte" : ["ancré dans une saison"]
+    },
+    {
+        "name" : "sonnet marotique",
+        "forme" : "14 vers répartis en 2 quatrains et 2 tercets",
+        "nombre de vers" : [4, 4, 3, 3],
+        "nombre de pieds" : [],
+        "rimes" : ["ABBA", "ABBA", "CCD", "EED"],
+        "contrainte" : []
+    },
+    {
+        "name" : "sonnet Peletier",
+        "forme" : "14 vers répartis en 2 quatrains et 2 tercets",
+        "nombre de vers" : [4, 4, 3, 3],
+        "nombre de pieds" : [],
+        "rimes" : ["ABBA", "ABBA", "CCD", "EDE"],
+        "contrainte" : ["alternance entre rimes féminines et masculines"]
+    },
+    {
+        "name" : "sonnet élisabethain",
+        "forme" : "14 vers répartis en 3 quatrains à rimes croisées et 1 distique final à rimes redoublées",
+        "nombre de vers" : [4, 4, 3, 3],
+        "nombre de pieds" : [],
+        "rimes" : ["ABAB", "CDCD", "EFEF", "GG"],
+        "contrainte" : []
+    },
+    {
+        "name" : "sonnet shakespearien",
+        "forme" : "14 vers répartis en 3 quatrain et 1 distique final à rimes redoublées",
+        "nombre de vers" : [4, 4, 3, 3],
+        "nombre de pieds" : [],
+        "rimes" : ["ABBA", "CDDC", "EFFE", "GG"],
+        "contrainte" : []
+    },
+    {
+        "name" : "sonnet irrégulier",
+        "forme" : "14 vers répartis en 2 quatrains et 2 tercets répartis librement",
+        "nombre de vers" : [4, 3, 4, 3],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "sonnet reflété",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "acrostiche",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "ballade",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "poème de Fibonacci",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "Fu",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "Limerick",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "Pantoum",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "Senryuu",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "rondeau",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "ballade",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "chanson de geste",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "ode",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "acrostiche",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    },
+    {
+        "name" : "",
+        "forme" : "",
+        "nombre de vers" : [],
+        "nombre de pieds" : [],
+        "rimes" : [],
+        "contrainte" : []
+    }
+]

@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Lavishly+Yours&family=Meddon&display=swap" rel="stylesheet">
     <!-- script -->
-     <script src="script/main.js"></script>
+     <script defer src="script/main.js"></script>
 </head>
 <body>
         <header>
@@ -22,52 +22,111 @@
             <img src="img/quill-drawing-a-line.png" alt="icone de plume">
         </header>
         <main>
-            <article id="warm-up-ex">
-                <h2>échauffement</h2>
-                <div>
-                    <form method="GET">
-                        <select name="" id="">
-                            <option value="">
-                                définition
-                            </option>
-                            <option value="">
-                                poésie
-                            </option>
-                        </select>
-                        <button>aléatoire</button>
-                        <button type="submit">confirmer</button>
-                    </form>
-                </div>
-            </article>
-            <article id="main-ex">
-                <h2>exercice long</h2>
-                <div>
-                    <form action="" method="get">
-                        <select name="" id="">
-                            <option value=""></option>
-                            <option value=""></option>
-                            <option value=""></option>
-                            <option value=""></option>
-                            <option value=""></option>
-                            <option value=""></option>
-                        </select>
-                        <button type="submit">confirmer</button>
-                    </form>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab ex excepturi culpa, nesciunt eveniet earum quo eum dolorem? Cum, harum.</p>
-                </div>
-            </article>
-            <article id="add-ex">
-                <h2>ajouter un exercice</h2>
-                <div>
-                    <form method="GET">
-                        <select name="add-ex" id="add-ex">
-                            <option value="warm-up">échauffement</option>
-                            <option value="main">exercice long</option>
-                        </select>
-                        <button type="submit">Ajouter un exercice</button>
-                    </form>
-                </div>
-            </article>
+            <div id="ex-output">
+                <p>En cours d'inspiration...</p>
+            </div>
+            <div id="ex-input">
+                <article id="inspiration">
+                    <div class="nav-icons">
+                        <img src="img/arrow_downward_alt_64dp_26130D_FILL0_wght100_GRAD-25_opsz48.svg" alt="placer l'exercice plus bas">
+                        <img src="img/arrow_upward_alt_64dp_26130D_FILL0_wght100_GRAD-25_opsz48.svg" alt="placer l'exercice plus haut">
+                        <img src="img/close_64dp_26130D_FILL0_wght400_GRAD0_opsz48.svg" alt="supprimer l'exercice">
+                    </div>
+                    <h2>inspiration</h2>
+                    <div>
+                        <form action="GET">
+                        <input type="checkbox" name="inspi-word" id="inspi-word">mots</input>
+                                <div action="GET">
+                                    <label for="inspi-word-nb">
+                                        <span>Nombre de mots à générer : </span>
+                                        <input type="number" name="inspi-word-nb" id="inspi-word-nb">
+                                    </label>
+                                    <label for="word-rare">
+                                        <input type="radio" name="word-rare">
+                                        <span>mots rares</span>
+                                    </label>
+                                    <label for="word-random">
+                                        <input type="radio" name="word-random">
+                                        <span>mots aléatoires</span>
+
+                                    </label>
+                                </div>
+                            <input type="checkbox" name="inspi-check-img" id="inspi-check-img">image</input>
+                            <button type="submit">Proposer une inspiration</button>
+                        </form>
+                    </div>
+                </article>
+                <article id="warm-up-ex">
+                    <div class="nav-icons">
+                        <img src="img/arrow_downward_alt_64dp_26130D_FILL0_wght100_GRAD-25_opsz48.svg" alt="placer l'exercice plus bas">
+                        <img src="img/arrow_upward_alt_64dp_26130D_FILL0_wght100_GRAD-25_opsz48.svg" alt="placer l'exercice plus haut">
+                        <img src="img/close_64dp_26130D_FILL0_wght400_GRAD0_opsz48.svg" alt="supprimer l'exercice">
+                    </div>
+                    <h2>échauffement</h2>
+                    <div>
+                        <form method="GET">
+                            <select name="" id="">
+                                <option value="po-fix">
+                                    poésie à forme fixe
+                                </option>
+                                <option value="oulipo">
+                                    oulipo
+                                </option>
+                                <option value="po-al">
+                                    poésie aléatoire
+                                </option>
+                                <option value="def">
+                                    définition
+                                </option>
+                                <option value="autre">
+                                    autres exercices
+                                </option>
+                            </select>
+                            <button>aléatoire</button>
+                            <button type="submit">confirmer</button>
+                        </form>
+                    </div>
+                </article>
+                <article id="main-ex">
+                    <div class="nav-icons">
+                        <img src="img/arrow_downward_alt_64dp_26130D_FILL0_wght100_GRAD-25_opsz48.svg" alt="placer l'exercice plus bas">
+                        <img src="img/arrow_upward_alt_64dp_26130D_FILL0_wght100_GRAD-25_opsz48.svg" alt="placer l'exercice plus haut">
+                        <img src="img/close_64dp_26130D_FILL0_wght400_GRAD0_opsz48.svg" alt="supprimer l'exercice">
+                    </div>
+                    <h2>exercice long</h2>
+                    <div>
+                        <form action="" method="get">
+                            <select name="" id="">
+                                <option value=""></option>
+                                <option value=""></option>
+                                <option value=""></option>
+                                <option value=""></option>
+                                <option value=""></option>
+                                <option value=""></option>
+                            </select>
+                            <button type="submit">confirmer</button>
+                        </form>
+                        <!-- <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ab ex excepturi culpa, nesciunt eveniet earum quo eum dolorem? Cum, harum.</p> -->
+                    </div>
+                </article>
+                <article id="add-ex">
+                    <div class="nav-icons">
+                        <img src="img/arrow_downward_alt_64dp_26130D_FILL0_wght100_GRAD-25_opsz48.svg" alt="placer l'exercice plus bas">
+                        <img src="img/arrow_upward_alt_64dp_26130D_FILL0_wght100_GRAD-25_opsz48.svg" alt="placer l'exercice plus haut">
+                        <img src="img/close_64dp_26130D_FILL0_wght400_GRAD0_opsz48.svg" alt="supprimer l'exercice">
+                    </div>
+                    <h2>ajouter un exercice</h2>
+                    <div>
+                        <form method="GET">
+                            <select name="add-ex" id="add-ex">
+                                <option value="warm-up">échauffement</option>
+                                <option value="main">exercice long</option>
+                            </select>
+                            <button type="submit">Ajouter un exercice</button>
+                        </form>
+                    </div>
+                </article>
+            </div>
         </main>
     <footer>
         <ul>

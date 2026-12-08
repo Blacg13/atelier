@@ -1,0 +1,29 @@
+[
+    {
+        "id": "1",
+        "name": "trauma character scene",
+        "description": "Imaginez une scène qui a impacté durablement votre personnage et écrivez une scène dans laquelle ce personnage la raconte.",
+        "label": [
+            "character",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "2",
+        "name": "intro character scene",
+        "description": "Écrivez la scène d'introduction d'un personnage. Imaginez une scène qui montre un de ses traits de personnalité principaux, tout en induisant en erreur sur un autre.",
+        "label": [
+            "character",
+            "action"
+        ]
+    },
+    {
+        "id": "3",
+        "name": "lore description scene",
+        "description": "Décrivez une scène quotidienne de la vie d'un endroit de votre univers.",
+        "label": [
+            "lore",
+            "description"
+        ]
+    }
+]

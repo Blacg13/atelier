@@ -409,11 +409,22 @@ textarea {
     font-size: 1rem;
     color: var(--dark);
     width: 100%;
-    padding: 6px;
+    padding: 6px 8px;
     border: 1px solid var(--secundary);
-    border-radius: 4px;
-    background-color: var(--light);
+    border-radius: 2px;
+    background-color: transparent;
     resize: vertical;
+    transition: background-color 0.2s;
+    &:focus {
+        background-color: var(--secundary-semi);
+    }
+}
+input[type=text]:focus, select:focus {
+    background-color: var(--secundary-semi);
+}
+::placeholder {
+    color: var(--secundary);
+    opacity: 0.8;
 }
 #idea input[type=text], #idea select {
     width: 100%;
@@ -421,13 +432,21 @@ textarea {
 #idea label {
     margin-bottom: -8px;
 }
-#idea .idea-long {
+#idea .idea-group {
     width: 100%;
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
     gap: 12px;
     &[hidden] {
+        display: none;
+    }
+}
+.error {
+    color: #A12C1F;
+    font-weight: 600;
+    text-align: center;
+    &:empty {
         display: none;
     }
 }

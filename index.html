@@ -60,14 +60,23 @@
                 <h2 id="idea-title">Proposer une idée</h2>
                 <div>
                     <form id="idea-form">
-                        <p class="hint">Vous avez une idée de consigne ? Proposez-la ! Elle s'ouvrira sur GitHub (un compte est nécessaire) pour que vous puissiez la relire avant de l'envoyer. Rien n'est enregistré sur ce site.</p>
-                        <label for="idea-type">Type d'exercice</label>
+                        <p class="hint">Vous avez une idée de consigne, de mot ou d’amélioration&nbsp;? Proposez-la&nbsp;! Elle s'ouvrira sur GitHub (un compte est nécessaire) pour que vous puissiez la relire avant de l'envoyer. Rien n'est enregistré sur ce site.</p>
+                        <label for="idea-type">Type d'idée</label>
                         <select name="idea-type" id="idea-type">
-                            <option value="oulipo">échauffement : contrainte oulipienne</option>
-                            <option value="autre">échauffement : autre exercice</option>
-                            <option value="long">exercice long</option>
+                            <option value="échauffement">échauffement</option>
+                            <option value="exercice long">exercice long</option>
+                            <option value="inspiration">mot pour l'inspiration</option>
+                            <option value="idée générale">idée générale (organisation, fonctionnement…)</option>
                         </select>
-                        <div class="idea-long" hidden>
+                        <div class="idea-group" data-for="échauffement">
+                            <label for="idea-category">Catégorie</label>
+                            <select name="idea-category" id="idea-category">
+                                <option value="poésie à forme fixe">poésie à forme fixe</option>
+                                <option value="oulipo">oulipo</option>
+                                <option value="autres exercices">autres exercices</option>
+                            </select>
+                        </div>
+                        <div class="idea-group" data-for="exercice long" hidden>
                             <label for="idea-theme">Thème</label>
                             <select name="idea-theme" id="idea-theme">
                                 <option value="personnage">personnage</option>
@@ -82,12 +91,24 @@
                                 <option value="mixte">mixte</option>
                             </select>
                         </div>
-                        <label for="idea-name">Titre</label>
-                        <input type="text" name="idea-name" id="idea-name" maxlength="80" required>
-                        <label for="idea-text">Consigne</label>
-                        <textarea name="idea-text" id="idea-text" rows="4" maxlength="1500" required></textarea>
-                        <label for="idea-example">Exemple <span class="optional">(facultatif)</span></label>
-                        <textarea name="idea-example" id="idea-example" rows="2" maxlength="800"></textarea>
+                        <div class="idea-group" data-for="inspiration" hidden>
+                            <label for="idea-word-kind">Type de mot</label>
+                            <select name="idea-word-kind" id="idea-word-kind">
+                                <option value="mot rare">mot rare</option>
+                                <option value="mot courant">mot courant</option>
+                            </select>
+                        </div>
+                        <label for="idea-name" id="idea-name-label">Titre</label>
+                        <input type="text" name="idea-name" id="idea-name" maxlength="80" required spellcheck="true" lang="fr" aria-describedby="idea-error">
+                        <p id="idea-error" class="error" aria-live="polite"></p>
+                        <div class="idea-group" data-for="échauffement|exercice long|idée générale">
+                            <label for="idea-text" id="idea-text-label">Consigne</label>
+                            <textarea name="idea-text" id="idea-text" rows="4" maxlength="1500" required spellcheck="true" lang="fr"></textarea>
+                        </div>
+                        <div class="idea-group" data-for="échauffement|exercice long">
+                            <label for="idea-example">Exemple <span class="optional">(facultatif)</span></label>
+                            <textarea name="idea-example" id="idea-example" rows="2" maxlength="800"></textarea>
+                        </div>
                         <button type="submit">proposer sur GitHub</button>
                     </form>
                 </div>

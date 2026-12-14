@@ -13,10 +13,15 @@ body:
     id: type
     attributes:
       label: Type
-      description: "oulipo (contrainte oulipienne), autre (autre échauffement) ou long (exercice long)"
-      placeholder: autre
+      description: "échauffement, exercice long, inspiration ou idée générale"
+      placeholder: échauffement
     validations:
       required: true
+  - type: input
+    id: categorie
+    attributes:
+      label: Catégorie
+      description: "Échauffement : poésie à forme fixe, oulipo ou autres exercices. Inspiration : mot rare ou mot courant"
   - type: input
     id: theme
     attributes:
@@ -31,15 +36,14 @@ body:
     id: titre
     attributes:
       label: Titre
+      description: Le titre de l'exercice, ou le mot proposé pour l'inspiration
     validations:
       required: true
   - type: textarea
     id: consigne
     attributes:
       label: Consigne
-      description: Le texte de l'exercice, tel qu'il apparaîtrait dans l'atelier.
-    validations:
-      required: true
+      description: Le texte de l'exercice tel qu'il apparaîtrait dans l'atelier, ou votre idée s'il s'agit d'une idée générale. Inutile pour un mot.
   - type: textarea
     id: exemple
     attributes:

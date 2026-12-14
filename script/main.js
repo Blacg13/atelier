@@ -101,6 +101,7 @@ function warmUpPrompt(category) {
                 title: `Poésie à forme fixe : ${form.name}`,
                 text: `Écrivez ${form.genre === "f" ? "une" : "un"} ${form.name} : ${form.forme}.`,
                 details,
+                example: form.exemple,
             };
         }
         case "oulipo": {
@@ -499,26 +500,68 @@ RESET_BUTTON.addEventListener("click", () => {
 // (modèle .github/ISSUE_TEMPLATE/idee-exercice.yml) que la personne relit et envoie elle-même.
 // Quand l'idée est acceptée (étiquette « à ajouter »), une GitHub Action ouvre une PR qui l'ajoute au JSON.
 const IDEA_FORM = document.querySelector("#idea-form");
-const IDEA_LONG = IDEA_FORM.querySelector(".idea-long");
+const IDEA_GROUPS = IDEA_FORM.querySelectorAll(".idea-group");
+const IDEA_NAME_LABEL = IDEA_FORM.querySelector("#idea-name-label");
+const IDEA_TEXT_LABEL = IDEA_FORM.querySelector("#idea-text-label");
+const IDEA_ERROR = IDEA_FORM.querySelector("#idea-error");
 const ISSUE_URL = "https://github.com/Blacg13/atelier/issues/new";
+// Un mot : des lettres, avec éventuellement un trait d'union ou une apostrophe à l'intérieur
+const WORD_PATTERN = /^\p{L}+(?:['’-]\p{L}+)*$/u;
 
-IDEA_FORM.elements["idea-type"].addEventListener("change", (event) => {
-    IDEA_LONG.hidden = event.target.value !== "long";
-});
+const normalizeWord = (word) => word.normalize("NFC").trim().toLowerCase().replace(/’/g, "'");
+
+// Affiche seulement les champs utiles au type choisi
+function updateIdeaFields() {
+    const type = IDEA_FORM.elements["idea-type"].value;
+    IDEA_GROUPS.forEach((group) => {
+        group.hidden = !group.dataset.for.split("|").includes(type);
+    });
+    const isWord = type === "inspiration";
+    IDEA_NAME_LABEL.textContent = isWord ? "Mot" : "Titre";
+    IDEA_FORM.elements["idea-name"].maxLength = isWord ? 40 : 80;
+    IDEA_FORM.elements["idea-text"].required = !isWord;
+    IDEA_TEXT_LABEL.textContent = type === "idée générale" ? "Votre idée" : "Consigne";
+    IDEA_ERROR.textContent = "";
+}
+IDEA_FORM.elements["idea-type"].addEventListener("change", updateIdeaFields);
+IDEA_FORM.elements["idea-name"].addEventListener("input", () => (IDEA_ERROR.textContent = ""));
+updateIdeaFields();
+
+// Vérifie un mot proposé : forme et doublon dans les deux listes déjà chargées
+function checkWord(word) {
+    if (!WORD_PATTERN.test(word)) return "Proposez un seul mot, sans chiffres ni espaces (le trait d'union et l'apostrophe sont acceptés).";
+    if (!data.words || !data.commonWords) return "";
+    const wanted = normalizeWord(word);
+    const found = [...data.words, ...data.commonWords].find((w) => normalizeWord(w) === wanted);
+    return found ? `« ${found} » fait déjà partie de la liste. Merci quand même !` : "";
+}
 
 IDEA_FORM.addEventListener("submit", (event) => {
     event.preventDefault();
     const field = (name) => IDEA_FORM.elements[name].value.trim();
-    const isLong = field("idea-type") === "long";
+    const type = field("idea-type");
+    const isWord = type === "inspiration";
+
+    if (isWord) {
+        const problem = checkWord(field("idea-name"));
+        if (problem) {
+            IDEA_ERROR.textContent = problem;
+            IDEA_FORM.elements["idea-name"].focus();
+            return;
+        }
+    }
+
+    const categories = { "échauffement": field("idea-category"), inspiration: field("idea-word-kind") };
     const params = new URLSearchParams({
         template: "idee-exercice.yml",
-        title: `[Idée] ${field("idea-name")}`,
-        type: field("idea-type"),
-        theme: isLong ? field("idea-theme") : "",
-        forme: isLong ? field("idea-form-type") : "",
+        title: `[Idée] ${isWord ? "mot : " : ""}${field("idea-name")}`,
+        type,
+        categorie: categories[type] ?? "",
+        theme: type === "exercice long" ? field("idea-theme") : "",
+        forme: type === "exercice long" ? field("idea-form-type") : "",
         titre: field("idea-name"),
-        consigne: field("idea-text"),
-        exemple: field("idea-example"),
+        consigne: isWord ? "" : field("idea-text"),
+        exemple: type === "échauffement" || type === "exercice long" ? field("idea-example") : "",
     });
     window.open(`${ISSUE_URL}?${params}`, "_blank", "noopener");
 });

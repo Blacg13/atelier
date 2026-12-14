@@ -15,9 +15,10 @@ Un atelier d'écriture de poche : composez votre session d'exercices, tirez des 
   - **poésie aléatoire** : nombre de vers, mètre et rimes tirés au hasard, parfois avec une contrainte bonus ;
   - **définition** : inventer la définition d'un mot rare ;
   - **autres exercices** : « Je me souviens », portrait chinois, écriture automatique…
-- **Exercice long** : une vingtaine de consignes à filtrer par thème (personnage ou univers) et par forme (dialogue, action, description, mixte).
+- **Exercice long** : une trentaine de consignes à filtrer par thème (personnage, univers ou intrigue) et par forme (dialogue, action, description, mixte).
 - **Session sur mesure** : ajoutez, supprimez et réordonnez les exercices avec les flèches. « Autre consigne » relance le tirage.
 - **Minuteur** : 2, 10 ou 30 minutes selon l'exercice, avec pause et signal sonore à la fin.
+- **Proposer une idée** : un formulaire ouvre une issue GitHub pré-remplie (modèle `.github/ISSUE_TEMPLATE/idee-exercice.yml`, étiquette « idée d'exercice »). Rien n'est stocké sur le site, et chaque idée est relue avant d'être ajoutée aux JSON.
 - **Sauvegarde automatique** : la session est gardée dans le navigateur (`localStorage`).
 - **Responsive et accessible** : mise en page mobile, libellés de formulaire, focus visible au clavier, annonces pour les lecteurs d'écran.
 

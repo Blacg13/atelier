@@ -56,6 +56,29 @@
                     </form>
                 </div>
             </article>
+            <article id="idea" aria-labelledby="idea-title">
+                <h2 id="idea-title">Proposer une idée</h2>
+                <div>
+                    <form id="idea-form">
+                        <p class="hint">Vous avez une idée de consigne ? Proposez-la ! Elle s'ouvrira sur GitHub (un compte est nécessaire) pour que vous puissiez la relire avant de l'envoyer. Rien n'est enregistré sur ce site.</p>
+                        <label for="idea-type">Type d'exercice</label>
+                        <select name="idea-type" id="idea-type">
+                            <option value="échauffement">échauffement</option>
+                            <option value="exercice long">exercice long</option>
+                            <option value="inspiration">inspiration</option>
+                        </select>
+                        <label for="idea-category">Catégorie ou thème <span class="optional">(facultatif)</span></label>
+                        <input type="text" name="idea-category" id="idea-category" maxlength="80" placeholder="oulipo, intrigue…">
+                        <label for="idea-name">Titre</label>
+                        <input type="text" name="idea-name" id="idea-name" maxlength="80" required>
+                        <label for="idea-text">Consigne</label>
+                        <textarea name="idea-text" id="idea-text" rows="4" maxlength="1500" required></textarea>
+                        <label for="idea-example">Exemple <span class="optional">(facultatif)</span></label>
+                        <textarea name="idea-example" id="idea-example" rows="2" maxlength="800"></textarea>
+                        <button type="submit">proposer sur GitHub</button>
+                    </form>
+                </div>
+            </article>
         </div>
     </main>
     <footer>
@@ -142,6 +165,7 @@
                             <option value="">au hasard</option>
                             <option value="character">personnage</option>
                             <option value="lore">univers</option>
+                            <option value="plot">intrigue</option>
                         </select>
                     </label>
                     <label>

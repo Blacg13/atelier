@@ -1,0 +1,34 @@
+name: Idée d'exercice
+description: Proposer une consigne pour l'atelier d'écriture
+title: "[Idée] "
+labels: ["idée d'exercice"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci pour votre idée ! Relisez-la puis cliquez sur le bouton vert pour l'envoyer.
+        Elle sera visible publiquement sur cette page.
+  - type: input
+    id: type
+    attributes:
+      label: Type d'exercice
+      description: inspiration, échauffement ou exercice long
+      placeholder: échauffement
+    validations:
+      required: true
+  - type: input
+    id: categorie
+    attributes:
+      label: Catégorie ou thème (facultatif)
+      placeholder: oulipo, poésie à forme fixe, personnage, intrigue…
+  - type: textarea
+    id: consigne
+    attributes:
+      label: Consigne
+      description: Le texte de l'exercice, tel qu'il apparaîtrait dans l'atelier.
+    validations:
+      required: true
+  - type: textarea
+    id: exemple
+    attributes:
+      label: Exemple (facultatif)

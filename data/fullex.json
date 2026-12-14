@@ -187,5 +187,77 @@
             "lore",
             "action"
         ]
+    },
+    {
+        "id": "22",
+        "name": "révélation",
+        "description": "Écrivez la scène où un personnage apprend une vérité qui renverse tout ce qu'il croyait. L'information doit arriver par le dialogue, au moment où il s'y attend le moins.",
+        "label": [
+            "plot",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "23",
+        "name": "marché conclu",
+        "description": "Deux personnages négocient un accord dont dépend la suite de l'histoire. Chacun cache ce qu'il veut vraiment : le lecteur doit le deviner à travers leurs répliques.",
+        "label": [
+            "plot",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "24",
+        "name": "point de non-retour",
+        "description": "Écrivez le moment où votre personnage fait un geste qui l'engage pour de bon dans l'aventure. Après cette scène, il ne doit plus pouvoir revenir en arrière.",
+        "label": [
+            "plot",
+            "action"
+        ]
+    },
+    {
+        "id": "25",
+        "name": "tout bascule",
+        "description": "Une scène tranquille est interrompue par l'élément perturbateur de votre histoire. Racontez le basculement en temps réel, sans résumé.",
+        "label": [
+            "plot",
+            "action"
+        ]
+    },
+    {
+        "id": "26",
+        "name": "calme avant la tempête",
+        "description": "Décrivez le lieu où va se dérouler le moment le plus important de votre intrigue, juste avant qu'il arrive. Glissez des indices qui annoncent ce qui va se passer.",
+        "label": [
+            "plot",
+            "description"
+        ]
+    },
+    {
+        "id": "27",
+        "name": "indices",
+        "description": "Décrivez une pièce où un événement important vient d'avoir lieu. Le lecteur doit pouvoir reconstituer ce qui s'est passé grâce aux seuls détails du décor.",
+        "label": [
+            "plot",
+            "description"
+        ]
+    },
+    {
+        "id": "28",
+        "name": "fausse piste",
+        "description": "Écrivez une scène qui pousse le lecteur vers une mauvaise conclusion, puis une courte scène qui la renverse. Les deux scènes doivent rester honnêtes : tout était déjà là.",
+        "label": [
+            "plot",
+            "mixte"
+        ]
+    },
+    {
+        "id": "29",
+        "name": "dénouement",
+        "description": "Écrivez la fin d'une histoire dont vous n'avez pas écrit le début. Le lecteur doit comprendre l'essentiel de l'intrigue grâce à ce que les personnages font, disent et voient.",
+        "label": [
+            "plot",
+            "mixte"
+        ]
     }
 ]

@@ -15,10 +15,10 @@ Un atelier d'écriture de poche : composez votre session d'exercices, tirez des 
   - **poésie aléatoire** : nombre de vers, mètre et rimes tirés au hasard, parfois avec une contrainte bonus ;
   - **définition** : inventer la définition d'un mot rare ;
   - **autres exercices** : « Je me souviens », portrait chinois, écriture automatique…
-- **Exercice long** : une trentaine de consignes à filtrer par thème (personnage, univers ou intrigue) et par forme (dialogue, action, description, mixte).
+- **Exercice long** : 33 consignes à filtrer par thème (personnage, univers ou intrigue) et par forme (dialogue, action, description, mixte).
 - **Session sur mesure** : ajoutez, supprimez et réordonnez les exercices avec les flèches. « Autre consigne » relance le tirage.
 - **Minuteur** : 2, 10 ou 30 minutes selon l'exercice, avec pause et signal sonore à la fin.
-- **Proposer une idée** : un formulaire ouvre une issue GitHub pré-remplie. Rien n'est stocké sur le site.
+- **Proposer une idée** : échauffement (par catégorie), exercice long (par thème et forme), mot pour l'inspiration (rare ou courant, avec vérification des doublons sur le site) ou idée générale. Le formulaire ouvre une issue GitHub pré-remplie. Rien n'est stocké sur le site.
 - **Sauvegarde automatique** : la session est gardée dans le navigateur (`localStorage`).
 - **Responsive et accessible** : mise en page mobile, libellés de formulaire, focus visible au clavier, annonces pour les lecteurs d'écran.
 
@@ -52,10 +52,12 @@ Pour ajouter une consigne, il suffit d'ajouter une entrée dans le fichier JSON 
 
 1. Une idée arrive sous forme d'issue, avec l'étiquette « idée d'exercice ».
 2. Si elle vous plaît, ajoutez-lui l'étiquette **« à ajouter »**.
-3. La GitHub Action `idee-vers-pr.yml` l'ajoute au bon fichier (`oulipo.json`, `warmups.json` ou `fullex.json`) et ouvre une pull request.
+3. La GitHub Action `idee-vers-pr.yml` l'ajoute au bon fichier (`poetry.json`, `oulipo.json`, `warmups.json`, `fullex.json`, `words.json` ou `common-words.json`) et ouvre une pull request. Pour un mot, elle vérifie aussi l'orthographe avec le dictionnaire français Hunspell et le signale dans la PR.
 4. Relisez la PR (vous pouvez y corriger la consigne), puis fusionnez-la : l'issue se ferme toute seule.
 
-Si l'idée est mal remplie, l'action laisse un commentaire sur l'issue pour expliquer pourquoi.
+Si l'idée est mal remplie, si c'est un doublon ou si c'est une idée générale (qui ne correspond à aucun fichier), l'action laisse un commentaire sur l'issue pour expliquer pourquoi.
+
+Une forme poétique proposée arrive avec ses champs détaillés vides (vers, pieds, rimes) : complétez-les dans la PR si besoin.
 
 Il faut avoir coché une fois, dans *Settings → Actions → General*, la case « Allow GitHub Actions to create and approve pull requests ».
 

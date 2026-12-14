@@ -33,6 +33,22 @@ jobs:
           ISSUE_BODY: ${{ github.event.issue.body }}
         run: node .github/scripts/ajouter-idee.mjs
 
+      # Pour un mot : vérification avec le dictionnaire français Hunspell.
+      # Un mot inconnu n'est pas refusé (beaucoup de mots rares n'y sont pas) : la PR le signale.
+      - name: Vérifier l'orthographe du mot
+        id: ortho
+        if: steps.ajout.outputs.mot != ''
+        env:
+          MOT: ${{ steps.ajout.outputs.mot }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq hunspell hunspell-fr > /dev/null
+          inconnu=$(printf '%s\n' "$MOT" | hunspell -i utf-8 -d fr_FR -l)
+          if [ -n "$inconnu" ]; then
+            echo "avertissement=⚠️ « $MOT » n'est pas dans le dictionnaire français Hunspell : vérifiez son orthographe avant de fusionner." >> "$GITHUB_OUTPUT"
+          else
+            echo "avertissement=✅ « $MOT » est reconnu par le dictionnaire français Hunspell." >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Ouvrir la pull request
         env:
           GH_TOKEN: ${{ github.token }}
@@ -40,6 +56,7 @@ jobs:
           FICHIER: ${{ steps.ajout.outputs.fichier }}
           TITRE: ${{ steps.ajout.outputs.titre }}
           BASE: ${{ github.event.repository.default_branch }}
+          ORTHO: ${{ steps.ortho.outputs.avertissement }}
         run: |
           branche="idee-$NUMERO"
           git config user.name "github-actions[bot]"
@@ -53,7 +70,9 @@ jobs:
           else
             gh pr create --base "$BASE" --head "$branche" \
               --title "Ajouter l'idée : $TITRE" \
-              --body "Ajoute à \`$FICHIER\` l'idée proposée dans #$NUMERO. Relisez la consigne avant de fusionner.
+              --body "Ajoute à \`$FICHIER\` l'idée proposée dans #$NUMERO. Relisez-la avant de fusionner.
+
+          $ORTHO
 
           Closes #$NUMERO"
           fi
@@ -65,4 +84,4 @@ jobs:
           NUMERO: ${{ github.event.issue.number }}
           ERREUR: ${{ steps.ajout.outputs.erreur }}
         run: |
-          gh issue comment "$NUMERO" --body "L'idée n'a pas pu être ajoutée automatiquement : ${ERREUR:-voir le journal de l'action}. Corrigez l'issue, puis retirez et remettez l'étiquette « à ajouter »."
+          gh issue comment "$NUMERO" --body "L'idée n'a pas pu être ajoutée automatiquement : ${ERREUR:-voir le journal de l'action}. S'il s'agit d'une erreur de saisie, corrigez l'issue, puis retirez et remettez l'étiquette « à ajouter »."

@@ -259,5 +259,41 @@
             "plot",
             "mixte"
         ]
+    },
+    {
+        "id": "30",
+        "name": "coup de théâtre",
+        "description": "Écrivez un dialogue entre deux personnages qui semblent d'accord sur tout. Dans la dernière réplique, une révélation inattendue (un plot twist) doit changer le sens de tout ce qui a été dit avant. Relisez : la révélation doit être surprenante, mais déjà possible dès le début.",
+        "label": [
+            "plot",
+            "dialogue"
+        ]
+    },
+    {
+        "id": "31",
+        "name": "avant / après",
+        "description": "Écrivez deux descriptions du même lieu ou du même personnage : la situation initiale de votre histoire, puis sa situation finale. Sans rien raconter de ce qui s'est passé entre les deux, le lecteur doit deviner l'intrigue grâce aux différences.",
+        "label": [
+            "plot",
+            "description"
+        ]
+    },
+    {
+        "id": "32",
+        "name": "rebondissement positif",
+        "description": "Votre personnage est sur le point d'échouer, tout semble perdu. Écrivez le rebondissement qui renverse la situation en sa faveur. Il ne doit pas tomber du ciel : il doit venir d'un choix du personnage ou d'un détail installé plus tôt.",
+        "label": [
+            "plot",
+            "action"
+        ]
+    },
+    {
+        "id": "33",
+        "name": "rebondissement négatif",
+        "description": "Votre personnage croit enfin avoir réussi. Écrivez le rebondissement qui fait tout basculer et le remet en danger, au moment même où il se détend.",
+        "label": [
+            "plot",
+            "action"
+        ]
     }
 ]

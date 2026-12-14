@@ -404,6 +404,42 @@ option, select, input {
 select {
     max-width: 100%;
 }
+textarea {
+    font-family: var(--typo-txt);
+    font-size: 1rem;
+    color: var(--dark);
+    width: 100%;
+    padding: 6px;
+    border: 1px solid var(--secundary);
+    border-radius: 4px;
+    background-color: var(--light);
+    resize: vertical;
+}
+#idea input[type=text], #idea select {
+    width: 100%;
+}
+#idea label {
+    margin-bottom: -8px;
+}
+#idea .idea-long {
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 12px;
+    &[hidden] {
+        display: none;
+    }
+}
+.hint {
+    font-size: 0.9rem;
+    font-style: italic;
+    text-align: center;
+}
+.optional {
+    font-size: 0.85rem;
+    font-style: italic;
+}
 input[type=number] {
     width: 6ch;
     text-align: center;

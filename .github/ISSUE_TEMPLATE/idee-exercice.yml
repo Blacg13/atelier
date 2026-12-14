@@ -8,19 +8,31 @@ body:
       value: |
         Merci pour votre idée ! Relisez-la puis cliquez sur le bouton vert pour l'envoyer.
         Elle sera visible publiquement sur cette page.
+        Le plus simple est de passer par le formulaire « Proposer une idée » du site, qui remplit les champs pour vous.
   - type: input
     id: type
     attributes:
-      label: Type d'exercice
-      description: inspiration, échauffement ou exercice long
-      placeholder: échauffement
+      label: Type
+      description: "oulipo (contrainte oulipienne), autre (autre échauffement) ou long (exercice long)"
+      placeholder: autre
     validations:
       required: true
   - type: input
-    id: categorie
+    id: theme
     attributes:
-      label: Catégorie ou thème (facultatif)
-      placeholder: oulipo, poésie à forme fixe, personnage, intrigue…
+      label: Thème
+      description: "Exercice long uniquement : personnage, univers ou intrigue"
+  - type: input
+    id: forme
+    attributes:
+      label: Forme
+      description: "Exercice long uniquement : dialogue, action, description ou mixte"
+  - type: input
+    id: titre
+    attributes:
+      label: Titre
+    validations:
+      required: true
   - type: textarea
     id: consigne
     attributes:
@@ -31,4 +43,5 @@ body:
   - type: textarea
     id: exemple
     attributes:
-      label: Exemple (facultatif)
+      label: Exemple
+      description: Facultatif

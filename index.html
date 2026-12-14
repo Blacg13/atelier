@@ -63,12 +63,25 @@
                         <p class="hint">Vous avez une idée de consigne ? Proposez-la ! Elle s'ouvrira sur GitHub (un compte est nécessaire) pour que vous puissiez la relire avant de l'envoyer. Rien n'est enregistré sur ce site.</p>
                         <label for="idea-type">Type d'exercice</label>
                         <select name="idea-type" id="idea-type">
-                            <option value="échauffement">échauffement</option>
-                            <option value="exercice long">exercice long</option>
-                            <option value="inspiration">inspiration</option>
+                            <option value="oulipo">échauffement : contrainte oulipienne</option>
+                            <option value="autre">échauffement : autre exercice</option>
+                            <option value="long">exercice long</option>
                         </select>
-                        <label for="idea-category">Catégorie ou thème <span class="optional">(facultatif)</span></label>
-                        <input type="text" name="idea-category" id="idea-category" maxlength="80" placeholder="oulipo, intrigue…">
+                        <div class="idea-long" hidden>
+                            <label for="idea-theme">Thème</label>
+                            <select name="idea-theme" id="idea-theme">
+                                <option value="personnage">personnage</option>
+                                <option value="univers">univers</option>
+                                <option value="intrigue">intrigue</option>
+                            </select>
+                            <label for="idea-form-type">Forme</label>
+                            <select name="idea-form-type" id="idea-form-type">
+                                <option value="dialogue">dialogue</option>
+                                <option value="action">action</option>
+                                <option value="description">description</option>
+                                <option value="mixte">mixte</option>
+                            </select>
+                        </div>
                         <label for="idea-name">Titre</label>
                         <input type="text" name="idea-name" id="idea-name" maxlength="80" required>
                         <label for="idea-text">Consigne</label>

@@ -122,7 +122,7 @@ function warmUpPrompt(category) {
         }
         default: {
             const exercise = pick(data.warmups);
-            return { title: capitalize(exercise.name), text: exercise.description };
+            return { title: capitalize(exercise.name), text: exercise.description, example: exercise.exemple };
         }
     }
 }
@@ -167,6 +167,7 @@ function mainPrompt({ theme, form }) {
     return {
         title: `${capitalize(exercise.name)} (${THEME_LABELS[exTheme] ?? exTheme}, ${exForm})`,
         text: exercise.description,
+        example: exercise.exemple,
     };
 }
 
@@ -496,17 +497,26 @@ RESET_BUTTON.addEventListener("click", () => {
 
 // Proposer une idée : rien n'est stocké ici, on ouvre une issue GitHub pré-remplie
 // (modèle .github/ISSUE_TEMPLATE/idee-exercice.yml) que la personne relit et envoie elle-même.
+// Quand l'idée est acceptée (étiquette « à ajouter »), une GitHub Action ouvre une PR qui l'ajoute au JSON.
 const IDEA_FORM = document.querySelector("#idea-form");
+const IDEA_LONG = IDEA_FORM.querySelector(".idea-long");
 const ISSUE_URL = "https://github.com/Blacg13/atelier/issues/new";
+
+IDEA_FORM.elements["idea-type"].addEventListener("change", (event) => {
+    IDEA_LONG.hidden = event.target.value !== "long";
+});
 
 IDEA_FORM.addEventListener("submit", (event) => {
     event.preventDefault();
     const field = (name) => IDEA_FORM.elements[name].value.trim();
+    const isLong = field("idea-type") === "long";
     const params = new URLSearchParams({
         template: "idee-exercice.yml",
         title: `[Idée] ${field("idea-name")}`,
         type: field("idea-type"),
-        categorie: field("idea-category"),
+        theme: isLong ? field("idea-theme") : "",
+        forme: isLong ? field("idea-form-type") : "",
+        titre: field("idea-name"),
         consigne: field("idea-text"),
         exemple: field("idea-example"),
     });

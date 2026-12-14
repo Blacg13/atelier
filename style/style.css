@@ -421,6 +421,16 @@ textarea {
 #idea label {
     margin-bottom: -8px;
 }
+#idea .idea-long {
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    gap: 12px;
+    &[hidden] {
+        display: none;
+    }
+}
 .hint {
     font-size: 0.9rem;
     font-style: italic;

@@ -1,0 +1,68 @@
+# Quand l'étiquette « à ajouter » est posée sur une issue « Idée d'exercice »,
+# ajoute l'idée au fichier JSON correspondant et ouvre une pull request à relire.
+# Seules les personnes qui gèrent le dépôt peuvent poser une étiquette.
+name: Idée acceptée vers PR
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: idees
+  cancel-in-progress: false
+
+jobs:
+  ajouter:
+    if: github.event.label.name == 'à ajouter'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Ajouter l'idée au JSON
+        id: ajout
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: node .github/scripts/ajouter-idee.mjs
+
+      - name: Ouvrir la pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+          FICHIER: ${{ steps.ajout.outputs.fichier }}
+          TITRE: ${{ steps.ajout.outputs.titre }}
+          BASE: ${{ github.event.repository.default_branch }}
+        run: |
+          branche="idee-$NUMERO"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branche"
+          git add "$FICHIER"
+          git commit -m "Ajouter l'idée #$NUMERO : $TITRE"
+          git push --force origin "$branche"
+          if gh pr view "$branche" --json state -q .state 2>/dev/null | grep -q OPEN; then
+            echo "La PR existe déjà, elle est mise à jour."
+          else
+            gh pr create --base "$BASE" --head "$branche" \
+              --title "Ajouter l'idée : $TITRE" \
+              --body "Ajoute à \`$FICHIER\` l'idée proposée dans #$NUMERO. Relisez la consigne avant de fusionner.
+
+          Closes #$NUMERO"
+          fi
+
+      - name: Signaler un problème sur l'issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMERO: ${{ github.event.issue.number }}
+          ERREUR: ${{ steps.ajout.outputs.erreur }}
+        run: |
+          gh issue comment "$NUMERO" --body "L'idée n'a pas pu être ajoutée automatiquement : ${ERREUR:-voir le journal de l'action}. Corrigez l'issue, puis retirez et remettez l'étiquette « à ajouter »."

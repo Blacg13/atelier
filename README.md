@@ -8,7 +8,7 @@ Un atelier d'écriture de poche : composez votre session d'exercices, tirez des 
 
 ## Fonctionnalités
 
-- **Inspiration** : tirez de 1 à 12 mots, rares (près de 3 000 mots) ou de tous les jours.
+- **Inspiration** : tirez de 1 à 12 mots, rares (environ 1 400 mots, chacun lu moins d’une fois par million de mots) ou courants (environ 1 700 mots).
 - **Échauffement**, en 5 catégories :
   - **poésie à forme fixe** : haïku, sonnets, ballade, rondeau, pantoum, limerick…
   - **Oulipo** : une cinquantaine de contraintes (lipogramme, S+7, boule de neige…), avec un exemple quand il y en a un ;
